@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useReducer } from "react";
 import { DOCS, REPOSITORY_URL } from "@/lib/shared";
+import { Install } from "../install";
 import { SiteHeader } from "../site-header";
 import { ActivityDrawer } from "./activity";
 import styles from "./cabinet.module.css";
@@ -28,6 +29,7 @@ export function Cabinet() {
               Khizana is an open source home for small apps that you run yourself. Your AI agent
               uses the same apps as you, and opens only the doors on its key.
             </p>
+            <Install />
             <div className={styles.start}>
               <Choice
                 legend="Open the cabinet as"

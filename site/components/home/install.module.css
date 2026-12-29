@@ -1,0 +1,63 @@
+.install {
+  --choice-ground: var(--lacquer-lit);
+  --choice-ink: var(--pale);
+  --choice-on: var(--pale);
+  --choice-on-ink: #2a0d17;
+  --choice-focus: var(--brass);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem 1rem;
+  margin-top: 1.75rem;
+}
+
+.command {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.35rem 0.35rem 0.35rem 1rem;
+  background: var(--lacquer-lit);
+
+  & code {
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  & button {
+    min-width: 5.5rem;
+    padding: 0.4rem 0.75rem;
+    background: var(--pale);
+    color: #2a0d17;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  & button:focus-visible {
+    outline: 3px solid var(--brass);
+    outline-offset: 2px;
+  }
+}
+
+.needs {
+  padding-block: 0.6rem;
+  color: var(--pale-quiet);
+}
+
+@media (width < 30rem) {
+  .command {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+    width: 100%;
+    padding-left: 0.75rem;
+
+    & code {
+      font-size: 0.8125rem;
+    }
+
+    & button {
+      min-width: 4.5rem;
+      padding-inline: 0.5rem;
+    }
+  }
+}
