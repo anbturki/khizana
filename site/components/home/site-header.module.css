@@ -1,0 +1,65 @@
+/* The cornice: a wide top board, then a narrower moulding under it. */
+.cornice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 1.5rem 1.1rem;
+  background: linear-gradient(
+    var(--lacquer-lit) calc(100% - 9px),
+    var(--lacquer-deep) calc(100% - 9px)
+  );
+  color: var(--pale);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-kufam);
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  font-weight: 600;
+
+  & a:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+}
+
+.search {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  cursor: pointer;
+}
+
+.theme {
+  border: 0;
+  background: var(--lacquer-deep);
+
+  & svg {
+    color: var(--pale);
+  }
+}
+
+@media (width < 30rem) {
+  .cornice {
+    padding-inline: 1rem;
+  }
+
+  .nav {
+    gap: 0.9rem;
+  }
+
+  .source {
+    display: none;
+  }
+}

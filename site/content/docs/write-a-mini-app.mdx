@@ -1,0 +1,170 @@
+---
+title: Write a mini-app
+description: Build a small app that people use on the web and agents use over MCP.
+---
+
+A mini-app is a TypeScript package inside the repository. It says what it needs, describes its actions, and
+gives a function for each one. Khizana does the rest: sign-in, permissions, storage, the activity log, the
+web request and the agent's tool.
+
+The example here is a small reading list. It has one action, **Save a book**.
+
+<Callout title="Apps are built in">
+  There is no way yet to load an app from outside. You add the package to the code and build Khizana with it.
+</Callout>
+
+## 1. Describe the action
+
+An operation spec is plain data, so the web app can import it too.
+
+```ts title="packages/mini-app-books/src/spec.ts"
+import { defineOperationSpec } from "@khizana/host-sdk";
+import { z } from "zod";
+
+export const BOOKS_APP_ID = "books";
+
+export const bookSchema = z.object({ title: z.string().min(1).max(200) });
+
+export const saveBookSpec = defineOperationSpec({
+  id: "save_book",
+  title: "Save a book",
+  description: "Adds a book to your reading list.",
+  access: "write",
+  destructive: false,
+  input: bookSchema,
+  output: z.object({ id: z.string(), title: z.string() }),
+  http: { method: "POST", path: "/books" },
+});
+```
+
+| Field | What it does |
+| --- | --- |
+| `id` | At least two words joined by `_`. The tool name is the app's prefix and this id: `books_save_book` |
+| `access` | `read` needs the viewer role, `write` needs editor |
+| `destructive` | Set it for actions that delete something for good. The input then needs `confirm: z.literal(true)` |
+| `input`, `output` | Checked on every call, whichever way it comes in |
+| `http` | The request for the web app |
+| `telegram` | Optional: a command for the Telegram bot |
+
+The description is what an agent reads to decide when to use the tool. Say what the action does and what it
+needs.
+
+## 2. Write the function
+
+```ts title="packages/mini-app-books/src/index.ts"
+import { bindOperation, defineMiniApp, type MiniAppContext, REF_CONTRACT_VERSION } from "@khizana/host-sdk";
+import { z } from "zod";
+import { BOOKS_APP_ID, saveBookSpec } from "./spec";
+
+type BooksContext = MiniAppContext<"records.write", never>;
+
+const saveBook = bindOperation(saveBookSpec, {
+  async handle(ctx: BooksContext, input) {
+    const id = crypto.randomUUID();
+    await ctx.ports["records.write"].put({
+      scope: "member",
+      collection: "books",
+      id,
+      data: input,
+    });
+    return { id, title: input.title };
+  },
+});
+```
+
+`ctx.ports` has one entry for each permission the app was given. `records.write` is storage. A record belongs
+to one member (`member`) or to the whole workspace (`workspace`).
+
+The context also holds the workspace, the role, who is calling and where the call came from.
+
+## 3. Add the manifest
+
+```ts title="packages/mini-app-books/src/index.ts"
+export const booksApp = defineMiniApp(() => ({
+  manifest: {
+    id: BOOKS_APP_ID,
+    name: "Books",
+    shortName: "Books",
+    description: "A list of books to read.",
+    icon: "book",
+    accent: "olive",
+    version: "0.1.0",
+    minHostVersion: "0.1.0",
+    permissions: { required: ["records.write"], optional: [] },
+    sensitivity: "normal",
+    settingsSchema: z.object({}),
+    events: { publishes: [], subscribes: [] },
+    ui: { navLabel: "Books" },
+    mcp: { toolsPrefix: "books" },
+    references: {
+      contractVersion: REF_CONTRACT_VERSION,
+      resourceKinds: [],
+      linkKinds: [],
+      capabilities: [],
+      iconKeys: [],
+    },
+  },
+  operations: [saveBook],
+  resolver: null,
+  embedder: null,
+}));
+```
+
+The app id is lowercase words joined by `-`. The tools prefix is lowercase letters and digits. `icon` is a
+[Lucide](https://lucide.dev/icons) icon name.
+
+An empty optional permission list is fine. If you add an optional permission, check that its port is there
+before you use it, because the owner may have refused it.
+
+## 4. Register the app
+
+1. Add the app to `FIRST_PARTY_MINI_APP_IDS` and `FIRST_PARTY_MINI_APPS` in
+   `apps/backend/src/host/first-party-mini-apps.ts`.
+2. Add its id to the `HOST_MINI_APPS` setting, a comma-separated list of the apps to run.
+3. Install the app in your workspace.
+
+The API checks every app when it starts, and stops with a list of problems if one breaks the rules.
+
+Agents can use `books_save_book` now. A page in the web app is a separate step.
+
+## 5. Add a page
+
+Pages of apps are part of the web app in `apps/client`.
+
+1. Add a route at `apps/client/src/app/[workspace]/@app/a/books/page.tsx`.
+2. Add the app id to `BUNDLED_APPS` in `apps/client/src/features/apps/bundled-opener.ts`.
+
+Look at the Gym page for a full example. The SDK's `createOperationClient` calls your operations with types
+taken from the specs.
+
+## Permissions
+
+| Permission | Lets the app |
+| --- | --- |
+| `records.write` | Store its own records |
+| `search.write` | Put its items in search |
+| `references.read`, `references.write` | Read and make links between items |
+| `files.read`, `files.write` | Read and store files |
+| `spaces.write` | Create page spaces of its own |
+| `notify.send` | Send notifications |
+| `reminders.write` | Offer daily reminders |
+| `scheduler.write` | Run scheduled work |
+| `events.publish` | Publish events that other apps can listen to |
+| `review.write` | Bring items back on a review schedule |
+| `ai.judge` | Ask a model to judge a text |
+| `email.receive`, `email.send` | Receive and send email |
+
+Ask only for what the app needs. The owner sees the list before installing it.
+
+## Limits
+
+| Limit | Value |
+| --- | --- |
+| Size of one record | 64 KB |
+| Records of one app in a workspace | 10,000 |
+| Length of a tool name | 64 characters |
+
+Scheduled work and event handlers can run more than once, so write them so that a second run does no harm.
+
+`packages/mini-app-fixture` is a small app that the tests use. It shows search, links, files and scheduled
+work.

@@ -1,0 +1,53 @@
+---
+title: Work
+description: Track your tasks and your agents' tasks across projects.
+---
+
+Work keeps tasks for all your projects in one place. You capture a task, sort it, plan it and finish it.
+Your agent can do the same.
+
+<ScreenPicture file="work" alt="The task list, with tasks from two projects, their statuses and due dates." />
+
+## Projects and keys
+
+Each project has a key of 2 to 10 capital letters or digits, such as `HOME`. Its tasks are numbered from
+it: `HOME-1`, `HOME-2` and so on. A project key never changes, and a task keeps its key even when you move
+it to another project.
+
+Projects can be grouped into areas. A project can also have its own [page spaces](/docs/apps/pages), for
+example one for research and one for decisions.
+
+## Statuses
+
+You name the statuses of each project. Each one belongs to a category: backlog, todo, active, done or
+canceled. Categories let Work show tasks from projects with different status names together.
+
+A captured task goes to the first backlog status, or to the first todo status if there is no backlog.
+
+## Tasks
+
+A task has a title, a status, a priority, and if you want them a due date, an assignee, labels and a
+milestone. It can have subtasks, and it can be blocked by or related to another task. Its description is a
+page.
+
+## Views
+
+Filter and sort tasks, then save the result as a view. A view is a list, a board or a calendar.
+
+## What your agent can do
+
+| To | It calls |
+| --- | --- |
+| See what is open for you | `work_my_tasks` |
+| Find and count tasks | `work_list_tasks`, `work_search_tasks`, `work_summarize_tasks` |
+| Add a task quickly | `work_capture_task` |
+| Add or change several at once | `work_create_tasks`, `work_update_tasks` |
+| Set up a project with spaces and first tasks | `work_create_project` |
+
+Deleting a project deletes its tasks and milestones, and that cannot be undone. Its page spaces go to the
+trash.
+
+## Export and import
+
+Work exports every area, project, milestone, view and task to a file, and imports the same file. An import
+adds and updates. It never removes anything.

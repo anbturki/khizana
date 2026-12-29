@@ -1,0 +1,49 @@
+{
+  "name": "khizana",
+  "version": "0.1.0-alpha.1",
+  "description": "Install and run Khizana, your own home for pages, work, gym and practice, with an MCP server for AI agents",
+  "keywords": [
+    "self-hosted",
+    "mcp",
+    "notes",
+    "personal",
+    "docker"
+  ],
+  "license": "Apache-2.0",
+  "author": "Ali Turki",
+  "homepage": "https://github.com/anbturki/khizana#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anbturki/khizana.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/anbturki/khizana/issues"
+  },
+  "type": "module",
+  "bin": {
+    "khizana": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "prepack": "bun scripts/build.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clack/prompts": "1.9.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@khizana/settings": "workspace:*"
+  }
+}

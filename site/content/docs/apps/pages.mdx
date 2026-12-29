@@ -1,0 +1,59 @@
+---
+title: Pages
+description: Documents and canvases, kept in spaces and shared with your agent.
+---
+
+Pages hold your writing. They live in spaces, and each space is a tree: a page can have pages under it.
+Spaces can be pinned to your home.
+
+<ScreenPicture file="pages" alt="A page named Studio plan with goals, a budget table and a next step." />
+
+## Documents
+
+A document is made of blocks: headings, lists, checklists, quotes, code, callouts, tables, images, files
+and a table of contents. You can mention another page, and that page then lists yours under **Linked
+from**. You can also embed a section of a document or one board of a canvas, either pinned to a version
+or always showing the latest.
+
+## Canvases
+
+A canvas holds boards of HTML placed side by side, with one shared stylesheet, sticky notes and links
+between boards. It suits screens and drawings. An agent can read one board and make small edits without
+sending the whole canvas again.
+
+A page is a document or a canvas from the start, and that does not change later.
+
+## Versions and the trash
+
+Every page keeps its saved versions. Your own edits within five minutes of each other are saved as one
+version. Restoring an old version adds it as the newest one, so you can undo that too.
+
+A deleted page moves to the trash with everything under it. Restoring it brings those pages back.
+
+If someone saves a page while you are editing it, Khizana asks whether to load their version or keep
+yours.
+
+## What your agent can do
+
+| To | It calls |
+| --- | --- |
+| Find a page and read part of it | `platform_search_pages`, `platform_read_page` |
+| Write or change a page | `platform_create_page`, `platform_update_page` |
+| Create many pages from Markdown | `platform_create_pages` |
+| Edit a canvas | `platform_read_board`, `platform_edit_canvas` |
+| Go back to an earlier version | `platform_list_page_versions`, `platform_restore_page` |
+
+<Callout title="Every key reaches pages">
+  Pages belong to the home, not to a mini-app. The list of apps on a key does not limit them. A key with
+  read access can read every page its member can, and one with write access can also change them.
+</Callout>
+
+## Limits
+
+| Limit | Value |
+| --- | --- |
+| Pages in a workspace | 5,000 |
+| Versions kept for a page | 50 |
+| Size of a document | 512 KB, without its files |
+| Boards on a canvas | 40 |
+| Files on a page | 100 |

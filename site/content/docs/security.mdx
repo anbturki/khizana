@@ -1,0 +1,75 @@
+---
+title: Security
+description: What Khizana protects, what it does not, and how to report a problem.
+---
+
+Khizana can hold private notes, mail and tasks, and it lets software act for you. This page says what
+stops an agent or an app from going too far, and what does not.
+
+## Roles
+
+| Role | Can |
+| --- | --- |
+| Owner | Everything, including members, apps and their permissions |
+| Editor | Read and write in the apps they can open |
+| Viewer | Read only |
+
+## Agents
+
+- A key belongs to one member and one workspace. It never has more access than that member.
+- A key has read access, write access or both, and can be limited to some mini-apps.
+- A key is shown once, ends after 90 days, and can be revoked at any time.
+- A key limited to some mini-apps still reaches pages, search, files and the other parts of the home, as far
+  as its read or write access goes.
+
+## Signing in
+
+- Only the owner can create an account, unless you change the sign-up rule. People you invite can join.
+- A sign-in link or code works once and for five minutes. One address gets at most 20 of them in an hour.
+- Other websites' pages cannot change anything with your session or call the MCP endpoint.
+
+## Mini-apps
+
+An app states the permissions it needs. An owner sees them before installing it and can refuse the optional
+ones. Without a permission, the app does not get that part of the home at all.
+
+Mini-apps run inside the server, in the same process. Permissions limit what an app is handed. They are not
+a sandbox against code written to do harm. Read the code of any app you add.
+
+## Data
+
+- Records of one workspace are not visible in another.
+- Some records belong to one member, such as gym sessions, and other members do not see them.
+- The database refuses changes to and deletion of activity log rows.
+- Uploaded files other than common images and audio are always downloaded, never opened in the page.
+
+## What it does not protect against
+
+- **Instructions hidden in content.** A page, a task or an email can hold text that tries to steer your
+  agent. Mail is marked as untrusted, but a model can still be fooled. Give agents that read outside content
+  a key without write access where you can.
+- **Someone with access to the machine.** They can read the database and the files.
+- **What your agent does elsewhere.** What it reads here goes to the company that runs the model.
+
+## What it connects to
+
+Khizana sends nothing to its authors. It calls another service only for something you use:
+
+| When | It calls |
+| --- | --- |
+| You set up email, S3, Google sign-in, Telegram or Claude | That service |
+| You turn on browser notifications | Your browser maker's push service |
+| A canvas uses a web font | Google Fonts, from the browser of whoever looks at it |
+| You add a mail domain in Mailbox, which is off by default | `cloudflare-dns.com`, to look up its records |
+| You run `setup` or `upgrade` | npm and the image registries |
+
+## This website
+
+This website, khizana.aliturki.com, counts visits and records how its pages are used, with cookies. The
+Khizana you run does not send anything to its authors.
+
+## Report a problem
+
+Please do not open a public issue. Use **Report a vulnerability** on the
+[Security tab of the repository](https://github.com/anbturki/khizana/security). This is a personal open
+source project, so there is no promised response time.

@@ -1,0 +1,2 @@
+ALTER TABLE "backup_snapshot" DROP CONSTRAINT "backup_snapshot_target_ck";--> statement-breakpoint
+ALTER TABLE "backup_snapshot" ADD CONSTRAINT "backup_snapshot_target_ck" CHECK ("backup_snapshot"."target" in ('s3'));

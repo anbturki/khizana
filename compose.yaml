@@ -1,0 +1,22 @@
+# For development only. To run Khizana for yourself, use: npx khizana setup
+name: khizana-dev
+services:
+  postgres:
+    image: postgres:17-alpine
+    ports: ["127.0.0.1:3962:5432"]
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: app
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U postgres -d app"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+  mailpit:
+    image: axllent/mailpit:v1.35.1
+    ports: ["127.0.0.1:3967:8025", "127.0.0.1:3968:1025"]
+volumes:
+  postgres:

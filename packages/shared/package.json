@@ -1,0 +1,23 @@
+{
+  "name": "@khizana/shared",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./config": "./config/index.ts",
+    "./host": "./host/index.ts",
+    "./schemas": "./schemas/index.ts",
+    "./sent-links": "./sent-links/index.ts",
+    "./work": "./work/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@anbase/env": "^0.4.4",
+    "zod": "^4.6.5"
+  },
+  "license": "Apache-2.0"
+}

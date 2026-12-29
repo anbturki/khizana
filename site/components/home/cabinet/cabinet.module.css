@@ -1,0 +1,488 @@
+.room {
+  flex: none;
+  padding: 1.75rem clamp(0.75rem, 3vw, 2.75rem) 1.5rem;
+  background: linear-gradient(var(--wall) calc(100% - 5.5rem), var(--floor) calc(100% - 5.5rem));
+}
+
+.cabinet {
+  max-width: 88rem;
+  margin-inline: auto;
+}
+
+.body {
+  display: grid;
+  gap: 14px;
+  margin-inline: 14px;
+  padding: 14px;
+  background: var(--lacquer);
+}
+
+.plinth {
+  height: 34px;
+  margin-inline: 14px;
+  background:
+    linear-gradient(var(--lacquer), var(--lacquer)) left bottom / 84px 100% no-repeat,
+    linear-gradient(var(--lacquer), var(--lacquer)) right bottom / 84px 100% no-repeat,
+    linear-gradient(var(--lacquer-deep), var(--lacquer-deep)) top / 100% 12px no-repeat;
+}
+
+.note {
+  margin-top: 0.75rem;
+  color: var(--wall-ink);
+  font-size: 0.9375rem;
+  text-align: center;
+}
+
+.headline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  padding: 2rem 1.5rem;
+  background: var(--lacquer-deep);
+  color: var(--pale);
+
+  & h1 {
+    max-width: 13em;
+    font-family: var(--font-kufam);
+    font-size: clamp(2.125rem, 1.35rem + 2.9vw, 3.75rem);
+    font-weight: 650;
+    letter-spacing: -0.025em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+
+  & > p {
+    max-width: 34em;
+    margin-top: 1.25rem;
+    color: var(--pale-quiet);
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+}
+
+.carving {
+  position: absolute;
+  top: 2.25rem;
+  right: 2.5rem;
+  color: var(--lacquer-lit);
+  font-family: var(--font-kufam);
+  font-size: clamp(4.5rem, 6.4vw, 6.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  pointer-events: none;
+  user-select: none;
+  display: none;
+}
+
+.headline > :not(.carving) {
+  position: relative;
+}
+
+.start {
+  --choice-ground: var(--lacquer-lit);
+  --choice-ink: var(--pale);
+  --choice-on: var(--pale);
+  --choice-on-ink: #2a0d17;
+  --choice-focus: var(--brass);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1.25rem 2rem;
+  margin-top: 1.75rem;
+}
+
+.links {
+  display: flex;
+  gap: 1.5rem;
+  padding-block: 0.6rem;
+
+  & a {
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--brass);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+  }
+}
+
+.compartment {
+  --choice-ground: var(--in-shade);
+  --choice-ink: var(--in-ink);
+  --choice-on: var(--in-solid);
+  --choice-on-ink: var(--in-solid-ink);
+  --choice-focus: var(--field-focus);
+  position: relative;
+  min-width: 0;
+  background: var(--inside);
+  color: var(--in-ink);
+
+  &[data-place="pages"] {
+    --inside: var(--in-pages);
+    --door-delay: 120ms;
+  }
+
+  &[data-place="work"] {
+    --inside: var(--in-work);
+  }
+
+  &[data-place="gym"] {
+    --inside: var(--in-gym);
+    --door-delay: 240ms;
+  }
+
+  &[data-place="mailbox"] {
+    --inside: var(--in-mailbox);
+    --door-delay: 360ms;
+  }
+
+  &[data-place="practice"] {
+    --inside: var(--in-practice);
+    --door-delay: 480ms;
+  }
+
+  &[data-place="key"],
+  &[data-place="activity"] {
+    --inside: var(--in-key);
+  }
+
+  & h2 {
+    margin-bottom: 0.85rem;
+    font-family: var(--font-kufam);
+    font-size: 1.3125rem;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+  }
+}
+
+/* The hard shade along the top and left is the thickness of the frame. */
+.interior {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.75rem 1.75rem 1.25rem;
+  box-shadow:
+    inset 0 9px 0 var(--in-shade),
+    inset 9px 0 0 var(--in-shade);
+}
+
+.content {
+  flex: 1;
+}
+
+.foot {
+  display: flex;
+  align-items: center;
+  min-height: 4.75rem;
+  padding-top: 0.75rem;
+
+  & > a {
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+}
+
+.toolCall {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+
+  & button {
+    justify-self: start;
+    max-width: 100%;
+    padding: 0.45rem 0.8rem;
+    border-radius: 3px;
+    background: var(--in-solid);
+    color: var(--in-solid-ink);
+    font-weight: 600;
+    text-align: left;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+  }
+
+  & code {
+    font-size: 0.875em;
+  }
+
+  & p {
+    min-height: 1.5em;
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+}
+
+.closed {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  padding: 6.5rem 1.5rem 2.75rem;
+  color: var(--pale);
+  text-align: center;
+  animation: settle 200ms 380ms backwards;
+
+  & > p {
+    padding: 0.15rem 0.75rem;
+    background: var(--lacquer-lit);
+    font-family: var(--font-kufam);
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+
+  & .toolCall button {
+    justify-self: center;
+    background: var(--pale);
+    color: #2a0d17;
+  }
+
+  & .toolCall p:not(:empty) {
+    background: var(--lacquer-lit);
+  }
+}
+
+@keyframes settle {
+  from {
+    opacity: 0;
+  }
+}
+
+.legend {
+  font-weight: 600;
+}
+
+.keyDrawing {
+  width: 100%;
+  max-width: 230px;
+  margin-bottom: 1rem;
+  fill: var(--brass);
+}
+
+.tooth {
+  transform-origin: 0 34px;
+  transition: scale 200ms;
+
+  &[data-on="false"] {
+    scale: 1 0;
+  }
+}
+
+.keyFields {
+  display: grid;
+  gap: 1rem;
+
+  & > p {
+    color: var(--in-quiet);
+    font-size: 0.9375rem;
+    line-height: 1.45;
+  }
+}
+
+.keyApps {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-content: start;
+  gap: 0.3rem 1.5rem;
+  margin-top: 0.4rem;
+
+  & label {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    cursor: pointer;
+  }
+
+  & input {
+    width: 1.05rem;
+    height: 1.05rem;
+    accent-color: var(--in-solid);
+  }
+}
+
+.log {
+  display: grid;
+  gap: 0.45rem;
+  align-content: start;
+  min-height: 8.2rem;
+
+  & li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 1rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+}
+
+.logApp {
+  display: none;
+  color: var(--in-quiet);
+}
+
+.logResult {
+  min-width: 3.4rem;
+  text-align: right;
+
+  &[data-failed="true"] {
+    color: var(--failed);
+    font-weight: 700;
+  }
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 1.75rem 1.5rem;
+  background: var(--lacquer-deep);
+  color: var(--pale);
+
+  & h2 {
+    font-family: var(--font-kufam);
+    font-size: 1.3125rem;
+    font-weight: 650;
+  }
+
+  & p {
+    max-width: 24em;
+    margin-block: 0.35rem 0.75rem;
+    color: var(--pale-quiet);
+  }
+
+  & a {
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--brass);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+  }
+}
+
+.cabinet :is(a, button):focus-visible,
+.cabinet input[type="checkbox"]:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.cabinet {
+  --focus: var(--brass);
+}
+
+.compartment {
+  --focus: var(--field-focus);
+}
+
+.closed {
+  --focus: var(--brass);
+}
+
+@media (width >= 44rem) {
+  .body {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .headline,
+  .compartment[data-place="activity"] {
+    grid-column: 1 / -1;
+  }
+
+  .headline {
+    padding: 3rem 2.5rem;
+  }
+
+  .compartment,
+  .empty {
+    grid-column: span 3;
+  }
+
+  .compartment[data-place="work"] {
+    grid-row: span 2;
+  }
+
+  .compartment[data-place="activity"] {
+    order: 1;
+  }
+
+  .log li {
+    grid-template-columns: 1fr auto auto;
+  }
+
+  .logApp {
+    display: inline;
+  }
+}
+
+@media (width >= 72rem) {
+  .body {
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-areas:
+      "head head head head head head head head work work work work"
+      "page page page page gym  gym  gym  gym  work work work work"
+      "mail mail mail prac prac prac prac prac key  key  key  key"
+      "log  log  log  log  log  log  log  log  free free free free";
+  }
+
+  .headline {
+    grid-area: head;
+    padding: 3rem 3rem 2.75rem;
+  }
+
+  .carving {
+    display: block;
+  }
+
+  .compartment[data-place] {
+    grid-column: auto;
+  }
+
+  .compartment[data-place="pages"] {
+    grid-area: page;
+  }
+
+  .compartment[data-place="work"] {
+    grid-area: work;
+  }
+
+  .compartment[data-place="gym"] {
+    grid-area: gym;
+  }
+
+  .compartment[data-place="mailbox"] {
+    grid-area: mail;
+  }
+
+  .compartment[data-place="practice"] {
+    grid-area: prac;
+  }
+
+  .compartment[data-place="key"] {
+    grid-area: key;
+  }
+
+  .compartment[data-place="activity"] {
+    order: 0;
+    grid-area: log;
+  }
+
+  .empty {
+    grid-area: free;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .closed {
+    animation: none;
+  }
+
+  .tooth {
+    transition: none;
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "khizana-site",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3965",
+    "build": "next build",
+    "share-card": "bun scripts/share-card.ts",
+    "settings-page": "bun scripts/settings-page.ts",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "biome check ."
+  },
+  "dependencies": {
+    "fumadocs-core": "17.0.4",
+    "fumadocs-mdx": "16.1.6",
+    "fumadocs-ui": "17.0.4",
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.13",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/mdx": "^2.0.14",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,169 @@
+.floor {
+  flex: 1;
+  padding: 3.5rem clamp(1.25rem, 5vw, 4.5rem) 2.5rem;
+  background: var(--floor);
+  color: var(--wall-ink);
+
+  & h2 {
+    font-family: var(--font-kufam);
+    font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem);
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  & a:focus-visible,
+  & pre:focus-visible {
+    outline: 3px solid var(--field-focus);
+    outline-offset: 3px;
+  }
+}
+
+.floor > * {
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.floor > * + * {
+  margin-top: 5rem;
+}
+
+.split {
+  display: grid;
+  gap: 2rem;
+
+  & > div > p {
+    max-width: 36em;
+    margin-top: 1rem;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+}
+
+.ways {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.75rem;
+
+  & dt {
+    font-weight: 600;
+  }
+}
+
+.code {
+  min-width: 0;
+
+  & pre {
+    overflow-x: auto;
+    padding: 1.5rem;
+    border-radius: 3px;
+    background: var(--lacquer-deep);
+    color: var(--pale);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+  }
+
+  & figcaption {
+    margin-top: 0.6rem;
+    color: var(--wall-quiet);
+    font-size: 0.9375rem;
+  }
+}
+
+/* Each app sits on a shelf board. */
+.apps {
+  margin-top: 1.25rem;
+
+  & li {
+    padding-block: 1.1rem 1rem;
+    border-bottom: 6px solid var(--shelf);
+  }
+
+  & a {
+    font-family: var(--font-kufam);
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--brass-deep);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+  }
+
+  & p {
+    max-width: 38em;
+    line-height: 1.5;
+  }
+}
+
+.limits {
+  display: grid;
+  gap: 1.5rem 3rem;
+  margin-top: 1.5rem;
+
+  & dt {
+    font-weight: 600;
+  }
+
+  & dd {
+    max-width: 30em;
+    line-height: 1.55;
+  }
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.5rem 3rem;
+
+  & nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    text-underline-offset: 4px;
+  }
+}
+
+.word {
+  display: block;
+  width: fit-content;
+  font-family: var(--font-kufam);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+@media (width >= 44rem) {
+  .apps li {
+    display: grid;
+    grid-template-columns: minmax(14rem, 1fr) 2fr;
+    align-items: baseline;
+    gap: 2rem;
+  }
+
+  .limits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (width >= 64rem) {
+  .floor > * {
+    max-width: 80rem;
+    margin-inline: auto;
+  }
+
+  .floor > * + * {
+    margin-top: 5rem;
+  }
+
+  .split {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .limits {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

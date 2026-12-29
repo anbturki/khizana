@@ -1,0 +1,40 @@
+{
+  "name": "@khizana/root",
+  "version": "0.0.0",
+  "description": "Your own home for pages, work, gym and practice, for you and your agents",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.2",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "check": "bun run lint",
+    "dev": "turbo run dev",
+    "format": "biome format --write .",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "test:e2e": "bun test ./e2e/install.test.ts",
+    "dev:setup": "bun scripts/dev-setup.ts",
+    "settings:generate": "bun packages/settings/scripts/generate.ts",
+    "settings:check": "bun packages/settings/scripts/generate.ts --check",
+    "notices": "bun scripts/notices.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.13",
+    "@happy-dom/global-registrator": "^21.0.4",
+    "@testing-library/dom": "^10.4.2",
+    "@types/bun": "^1.4.2",
+    "@types/node": "^26.6.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "playwright-core": "1.66.1",
+    "turbo": "^2.11.3",
+    "typescript": "^7.0.2"
+  },
+  "license": "Apache-2.0"
+}

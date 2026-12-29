@@ -1,0 +1,514 @@
+{
+  "common": {
+    "appName": "Khizana",
+    "language": "اللغة",
+    "cancel": "إلغاء"
+  },
+  "states": {
+    "loading": "جارٍ التحميل",
+    "errorTitle": "حدث خطأ ما",
+    "errorDescription": "تعذّر تحميل هذا المحتوى. تحقّق من اتصالك ثم حاول مرة أخرى.",
+    "retry": "حاول مرة أخرى"
+  },
+  "notFound": {
+    "title": "الصفحة غير موجودة",
+    "description": "هذه الصفحة غير موجودة، أو أنها تتبع مساحة عمل لست عضوًا فيها.",
+    "home": "الذهاب إلى مساحة عملك"
+  },
+  "home": {
+    "noWorkspaceTitle": "لا توجد لديك مساحة عمل بعد",
+    "noWorkspaceDescription": "أنشئ مساحة عمل لتثبيت التطبيقات وربط الوكلاء.",
+    "title": "الرئيسية",
+    "greeting": {
+      "morning": "صباح الخير يا {name}",
+      "afternoon": "طاب يومك يا {name}",
+      "evening": "مساء الخير يا {name}",
+      "welcome": "أهلًا يا {name}"
+    },
+    "searchIn": "ابحث في كل شيء داخل {workspace}",
+    "yourApps": "تطبيقاتك",
+    "addApp": "إضافة تطبيق",
+    "allApps": "كل التطبيقات",
+    "needsAccess": "يحتاج إلى إذن",
+    "noApps": "لا توجد تطبيقات بعد. أضف تطبيقًا لتبدأ.",
+    "recentActivity": "النشاط الأخير",
+    "allActivity": "عرض كل النشاط",
+    "noActivity": "لم يحدث شيء هنا بعد.",
+    "connectedAgents": "الوكلاء المتصلون",
+    "agentsNone": "لا يستطيع أي وكيل الوصول إلى مساحة العمل هذه بعد.",
+    "agentsReadWrite": "يستطيع الوكلاء هنا القراءة والكتابة.",
+    "agentsReadOnly": "يستطيع الوكلاء هنا القراءة فقط.",
+    "manageAgents": "إدارة الوكلاء",
+    "searchShortcut": "Ctrl K"
+  },
+  "signIn": {
+    "failed": {
+      "title": "لم يتم تسجيل دخولك",
+      "usedLink": "استُخدم هذا الرابط من قبل أو انتهت مدته. اطلب رابطا جديدا وافتحه مرة واحدة.",
+      "refused": "لا يمكن لهذا العنوان إنشاء حساب هنا. اطلب دعوة من المالك.",
+      "other": "حدث خطأ. حاول مرة أخرى، واذكر هذا الرمز عند الإبلاغ: {code}",
+      "back": "العودة إلى تسجيل الدخول"
+    },
+    "noEmail": {
+      "title": "افتح رابط تسجيل الدخول",
+      "description": "لم يُضبط البريد الإلكتروني هنا، لذلك لا يمكن إرسال رمز. على الجهاز الذي يعمل عليه خزانة، شغّل هذا الأمر وافتح الرابط الذي يظهر."
+    },
+    "metaTitle": "تسجيل الدخول",
+    "title": "تسجيل الدخول إلى Khizana",
+    "description": "تابع باستخدام Google، أو احصل على رمز لمرة واحدة عبر البريد الإلكتروني.",
+    "descriptionGoogle": "تابع باستخدام حسابك في Google.",
+    "descriptionCode": "احصل على رمز لمرة واحدة عبر البريد الإلكتروني.",
+    "descriptionLink": "احصل على رابط تسجيل دخول عبر البريد الإلكتروني.",
+    "descriptionGoogleOrLink": "تابع باستخدام Google، أو احصل على رابط تسجيل دخول عبر البريد الإلكتروني.",
+    "or": "أو",
+    "emailLabel": "البريد الإلكتروني",
+    "invalidEmail": "أدخل عنوان بريد إلكتروني صالحًا.",
+    "sendCode": "أرسل لي رمزًا",
+    "sendLink": "أرسل لي رابط تسجيل دخول بدلًا من ذلك",
+    "sendLinkOnly": "أرسل لي رابط تسجيل دخول",
+    "checkEmail": "تحقّق من بريدك الإلكتروني",
+    "codeSentTo": "أدخل الرمز الذي أرسلناه إلى <b>{email}</b>.",
+    "codeLabel": "رمز تسجيل الدخول",
+    "verify": "تسجيل الدخول",
+    "verifying": "جارٍ تسجيل الدخول",
+    "resend": "إعادة إرسال الرمز",
+    "resendIn": "إعادة إرسال الرمز بعد {seconds} ث",
+    "codeResent": "أرسلنا رمزًا جديدًا.",
+    "changeEmail": "استخدم بريدًا إلكترونيًا آخر",
+    "linkSentTo": "أرسلنا رابط تسجيل الدخول إلى <b>{email}</b>. افتحه على هذا الجهاز للمتابعة."
+  },
+  "shell": {
+    "apps": "التطبيقات",
+    "activity": "النشاط",
+    "settings": "الإعدادات",
+    "switcherLabel": "تبديل مساحة العمل، الحالية: {name}",
+    "switcherHeading": "مساحات العمل",
+    "personal": "شخصية",
+    "current": "مساحة العمل الحالية",
+    "newWorkspace": "مساحة عمل جديدة",
+    "accountLabel": "قائمة حساب {name}",
+    "signOut": "تسجيل الخروج",
+    "signingOut": "جارٍ تسجيل الخروج",
+    "home": "الرئيسية",
+    "search": "البحث",
+    "notifications": "الإشعارات",
+    "mainNav": "التنقل الرئيسي",
+    "you": "أنت",
+    "unreadCount": "{count} غير مقروءة",
+    "notificationsUnread": "الإشعارات، {count} غير مقروءة",
+    "skipToContent": "تخطَّ إلى المحتوى"
+  },
+  "createWorkspace": {
+    "title": "مساحة عمل جديدة",
+    "description": "مساحة مشتركة لها تطبيقاتها وأعضاؤها ونشاطها.",
+    "nameLabel": "الاسم",
+    "nameRequired": "أدخل اسمًا.",
+    "nameTooLong": "استخدم {max} حرفًا أو أقل.",
+    "submit": "إنشاء مساحة العمل",
+    "pending": "جارٍ الإنشاء"
+  },
+  "apps": {
+    "title": "التطبيقات",
+    "description": "أضف تطبيقات إلى {workspace}. أنت تختار ما يمكن لكل تطبيق الوصول إليه.",
+    "emptyTitle": "لا توجد تطبيقات متاحة بعد",
+    "emptyDescription": "ستظهر هنا التطبيقات المتاحة.",
+    "ownerOnly": "يستطيع المالكون فقط تثبيت التطبيقات وتغييرها.",
+    "status": {
+      "installed": "مثبّت",
+      "disabled": "معطّل",
+      "uninstalled": "غير مثبّت",
+      "needs_consent": "يحتاج إلى إذن"
+    },
+    "install": "تثبيت",
+    "enable": "تفعيل",
+    "disable": "تعطيل",
+    "uninstall": "إلغاء التثبيت",
+    "actionsFor": "إجراءات {name}",
+    "installTitle": "تثبيت {name}",
+    "installDescription": "اختر من يمكنه استخدامه وما المسموح له في مساحة العمل هذه.",
+    "installing": "جارٍ التثبيت",
+    "audience": "من يمكنه استخدامه",
+    "audienceOptions": {
+      "all_members": "جميع أعضاء مساحة العمل",
+      "owners_only": "المالكون فقط"
+    },
+    "activation": "كيف يحصل عليه الأعضاء",
+    "activationOptions": {
+      "opt_in": "يفعّله الأعضاء بأنفسهم",
+      "default_on": "مفعّل للجميع، ويمكن للأعضاء إخفاؤه",
+      "required": "مفعّل دائمًا للجميع"
+    },
+    "permissions": "الأذونات",
+    "requiredPermission": "مطلوب",
+    "noPermissions": "لا يطلب هذا التطبيق أي أذونات.",
+    "permission": {
+      "searchWrite": "إضافة عناصره إلى بحث مساحة العمل",
+      "referencesRead": "قراءة الروابط بين العناصر",
+      "referencesWrite": "إنشاء الروابط بين العناصر وإزالتها",
+      "filesRead": "قراءة ملفاته الخاصة",
+      "filesWrite": "حفظ ملفاته الخاصة وحذفها، ومنها الملفات التي يرفعها الأعضاء إليه",
+      "notifySend": "إرسال إشعارات إلى أعضاء مساحة العمل",
+      "schedulerWrite": "جدولة مهامه لتعمل لاحقًا",
+      "eventsPublish": "إبلاغ التطبيقات الأخرى عندما يحدث شيء فيه"
+    },
+    "uninstallTitle": "إلغاء تثبيت {name}؟",
+    "uninstallDescription": "يفقد الأعضاء الوصول إليه فورًا. يمكنك تثبيته مرة أخرى لاحقًا.",
+    "uninstalling": "جارٍ إلغاء التثبيت",
+    "add": "إضافة",
+    "addNamed": "إضافة {name}",
+    "review": "مراجعة",
+    "reviewNamed": "مراجعة أذونات {name}",
+    "needsAccessTo": "يحتاج إلى إذن: {permissions}",
+    "open": "فتح",
+    "openStandalone": "فتح في صفحة مستقلة",
+    "permissionInfo": {
+      "searchWrite": {
+        "title": "البحث",
+        "detail": "إظهار عناصر {app} في بحث {workspace}."
+      },
+      "referencesRead": {
+        "title": "قراءة الروابط",
+        "detail": "معرفة كيف ترتبط عناصر {app} بعناصر أخرى."
+      },
+      "referencesWrite": {
+        "title": "الروابط",
+        "detail": "السماح للتطبيقات الأخرى بالربط بعناصر {app}."
+      },
+      "filesRead": {
+        "title": "الملفات",
+        "detail": "قراءة الملفات المحفوظة في {app}."
+      },
+      "filesWrite": {
+        "title": "حفظ الملفات",
+        "detail": "حفظ الملفات وحذفها، ومنها ما ترفعه إلى {app}."
+      },
+      "notifySend": {
+        "title": "الإشعارات",
+        "detail": "إرسال تذكيرات وتنبيهات إليك."
+      },
+      "schedulerWrite": {
+        "title": "المهام المجدولة",
+        "detail": "تشغيل مهامه لاحقًا وفق جدول."
+      },
+      "eventsPublish": {
+        "title": "تحديثات للتطبيقات الأخرى",
+        "detail": "إبلاغ التطبيقات الأخرى حين يتغير شيء في {app}."
+      }
+    }
+  },
+  "review": {
+    "title": "مراجعة أذونات {name}",
+    "descriptionOwner": "يعمل {name} داخل {workspace}. أنت تقرر ما يمكنه الوصول إليه.",
+    "descriptionMember": "يعمل {name} داخل {workspace}. المالكون يقررون ما يمكنه الوصول إليه.",
+    "pausedOwner": "يحتاج الإصدار {version} إلى {count, plural, one {إذن إضافي واحد} other {# أذونات إضافية}}. يبقى {name} متوقفًا حتى تسمح بذلك.",
+    "pausedMember": "يحتاج الإصدار {version} إلى {count, plural, one {إذن إضافي واحد} other {# أذونات إضافية}}. يبقى {name} متوقفًا حتى يسمح المالك بذلك.",
+    "required": "مطلوبة",
+    "optional": "اختيارية",
+    "optionalEditable": "اختيارية، يمكنك تغييرها في أي وقت",
+    "granted": "ممنوح",
+    "new": "جديد",
+    "allow": "السماح والمتابعة",
+    "save": "حفظ",
+    "saving": "جارٍ الحفظ",
+    "cancel": "إلغاء",
+    "close": "إغلاق"
+  },
+  "appOptions": {
+    "label": "خيارات {name}",
+    "hide": {
+      "title": "إخفاء من قوائمي",
+      "detail": "يبقى الوصول كما هو. يختفي من قوائمك وأدوات الوكلاء وتيليجرام.",
+      "locked": "يشترط مالك مساحة العمل وجود {name}."
+    },
+    "show": {
+      "title": "إظهار في قوائمي",
+      "detail": "إعادة {name} إلى قوائمك وأدوات الوكلاء وتيليجرام."
+    },
+    "permissions": {
+      "title": "الأذونات",
+      "detail": "اطّلع على ما يمكن لـ {name} الوصول إليه وغيّره.",
+      "detailMember": "اطّلع على ما يمكن لـ {name} الوصول إليه."
+    },
+    "turnOff": {
+      "title": "إيقاف للجميع",
+      "detail": "لن يتمكن أحد من فتح {name} حتى يعيد المالك تشغيله."
+    },
+    "turnOn": {
+      "title": "تشغيل",
+      "detail": "يستطيع الأعضاء فتح {name} مجددًا."
+    },
+    "uninstall": {
+      "title": "إلغاء التثبيت",
+      "detail": "للمالكين فقط. يفقد الأعضاء الوصول فورًا."
+    }
+  },
+  "addApps": {
+    "title": "إضافة تطبيقات",
+    "description": "أضف تطبيقات إلى {workspace}. أنت تختار ما يمكن لكل تطبيق الوصول إليه.",
+    "close": "إغلاق",
+    "searchLabel": "البحث في التطبيقات",
+    "filterLabel": "تصفية التطبيقات",
+    "filter": {
+      "all": "الكل",
+      "available": "متاحة",
+      "installed": "مثبّتة",
+      "needs_access": "تحتاج إلى إذن"
+    },
+    "noMatch": "لا توجد تطبيقات مطابقة",
+    "noMatchDescription": "جرّب كلمة أو تصفية أخرى.",
+    "backToList": "كل التطبيقات",
+    "version": "الإصدار {version}",
+    "needs": "يحتاج إلى",
+    "canAlso": "يمكنه أيضًا، إن سمحت",
+    "reviewAccess": "مراجعة الأذونات",
+    "addTo": "إضافة إلى {workspace}",
+    "count": "{count, plural, one {تطبيق واحد} two {تطبيقان} few {# تطبيقات} many {# تطبيقًا} other {# تطبيق}}",
+    "footerHint": "أضف تطبيقًا لترى ما يمكنه الوصول إليه",
+    "action": {
+      "open": "فتح",
+      "review": "مراجعة",
+      "add": "إضافة"
+    },
+    "actionNamed": {
+      "open": "فتح {name}",
+      "review": "مراجعة أذونات {name}",
+      "add": "إضافة {name}"
+    }
+  },
+  "spotlight": {
+    "title": "البحث",
+    "inputLabel": "ابحث في كل شيء داخل {workspace}",
+    "placeholder": "ابحث في التطبيقات والعناصر والصفحات",
+    "escKey": "Esc",
+    "enterKey": "Enter",
+    "appKind": "تطبيق",
+    "idle": "اكتب للبحث في التطبيقات والعناصر والصفحات.",
+    "searching": "جارٍ البحث",
+    "noResults": "لا نتائج لـ {query}",
+    "hintMove": "تنقل",
+    "hintOpen": "فتح",
+    "hintClose": "إغلاق",
+    "groups": {
+      "label": "النتائج",
+      "recent": "عمليات البحث الأخيرة",
+      "apps": "التطبيقات",
+      "items": "في تطبيقاتك",
+      "goto": "انتقل إلى"
+    },
+    "goto": {
+      "home": "الرئيسية",
+      "activity": "النشاط",
+      "notifications": "الإشعارات",
+      "apps": "التطبيقات",
+      "members": "الإعدادات: الأعضاء",
+      "agents": "الإعدادات: الوكلاء المتصلون"
+    },
+    "scope": "في {workspace}",
+    "preview": "معاينة",
+    "details": "التفاصيل",
+    "recentSub": "بحث سابق",
+    "gotoSub": "صفحة",
+    "upKey": "↑",
+    "downKey": "↓",
+    "count": "{count, plural, zero {لا نتائج} one {نتيجة واحدة} two {نتيجتان} few {# نتائج} many {# نتيجة} other {# نتيجة}}",
+    "appState": {
+      "available": "تطبيق، متاح للإضافة",
+      "installed": "تطبيق، مثبّت",
+      "needs_access": "تطبيق، يحتاج إلى إذن"
+    },
+    "close": "إغلاق البحث"
+  },
+  "activity": {
+    "title": "النشاط",
+    "description": "ما فعله الأشخاص والوكلاء في مساحة العمل هذه.",
+    "emptyTitle": "لا يوجد نشاط بعد",
+    "emptyDescription": "ستظهر هنا عمليات التثبيت والدعوات وإجراءات الوكلاء.",
+    "loadMore": "تحميل المزيد",
+    "loadingMore": "جارٍ تحميل المزيد",
+    "failed": "فشل",
+    "actorKind": {
+      "user": "شخص",
+      "system": "النظام",
+      "mcp_client": "وكيل",
+      "telegram": "تيليجرام",
+      "job": "مهمة في الخلفية"
+    }
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "description": "ما أرسلته إليك التطبيقات في مساحة العمل هذه.",
+    "emptyTitle": "لا توجد إشعارات",
+    "emptyDescription": "حين يكون لدى تطبيق شيء لك، سيظهر هنا.",
+    "unread": "غير مقروء"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "close": "إغلاق الإعدادات",
+    "back": "العودة إلى الإعدادات",
+    "navLabel": "أقسام الإعدادات",
+    "searchLabel": "البحث في الإعدادات",
+    "searchPlaceholder": "بحث",
+    "groups": {
+      "workspace": "مساحة العمل",
+      "account": "الحساب"
+    },
+    "sections": {
+      "general": "عام",
+      "members": "الأعضاء",
+      "agents": "الوكلاء المتصلون",
+      "profile": "الملف الشخصي",
+      "notifications": "الإشعارات",
+      "appearance": "المظهر واللغة"
+    },
+    "general": {
+      "title": "عام",
+      "description": "مساحة العمل هذه ومكانك فيها.",
+      "personal": "مساحة عمل شخصية",
+      "shared": "مساحة عمل مشتركة",
+      "role": "دورك",
+      "roleDetail": "ما يمكنك تغييره هنا."
+    },
+    "profile": {
+      "title": "الملف الشخصي",
+      "description": "كيف تظهر في Khizana.",
+      "email": "البريد الإلكتروني"
+    },
+    "notifications": {
+      "title": "الإشعارات",
+      "description": "أين يمكن لكل تطبيق الوصول إليك في مساحة العمل هذه.",
+      "emptyTitle": "لا توجد تطبيقات ترسل إشعارات",
+      "emptyDescription": "ستظهر هنا التطبيقات التي يمكنك فتحها مع قنواتها.",
+      "toggleLabel": "{app}: {channel}",
+      "channels": {
+        "in_app": "داخل Khizana",
+        "email": "البريد الإلكتروني"
+      }
+    },
+    "appearance": {
+      "title": "المظهر واللغة",
+      "description": "شكل Khizana واللغة التي يستخدمها على هذا الجهاز.",
+      "theme": "السمة",
+      "themeDetail": "فاتحة أو داكنة أو مطابقة لهذا الجهاز.",
+      "language": "اللغة",
+      "languageDetail": "تُقرأ العربية من اليمين إلى اليسار.",
+      "themes": {
+        "light": "فاتحة",
+        "dark": "داكنة",
+        "system": "الجهاز"
+      },
+      "languages": {
+        "en": "English",
+        "ar": "العربية"
+      }
+    }
+  },
+  "members": {
+    "heading": "الأعضاء",
+    "invite": "دعوة عضو",
+    "emptyTitle": "أنت وحدك حتى الآن",
+    "emptyDescription": "ادعُ أشخاصًا لمشاركة تطبيقات مساحة العمل هذه.",
+    "you": "أنت",
+    "roleFor": "دور {name}",
+    "role": {
+      "owner": "مالك",
+      "editor": "محرّر",
+      "viewer": "مشاهد"
+    },
+    "remove": "إزالة",
+    "removeFor": "إزالة {name}",
+    "removeTitle": "إزالة {name}؟",
+    "removeDescription": "سيفقد الوصول إلى مساحة العمل هذه وتطبيقاتها.",
+    "removing": "جارٍ الإزالة",
+    "leave": "مغادرة مساحة العمل",
+    "leaveTitle": "مغادرة {name}؟",
+    "leaveDescription": "ستفقد الوصول إلى مساحة العمل هذه حتى يدعوك أحد مرة أخرى.",
+    "leaving": "جارٍ المغادرة",
+    "personalNote": "هذه مساحة عملك الشخصية. هي لك وحدك ولا يمكن مشاركتها أو مغادرتها.",
+    "invitationsHeading": "دعوات معلّقة",
+    "expires": "تنتهي",
+    "inviteTitle": "دعوة عضو",
+    "inviteDescription": "نرسل إليه رابطًا بالبريد الإلكتروني للانضمام إلى مساحة العمل هذه.",
+    "emailLabel": "البريد الإلكتروني",
+    "invalidEmail": "أدخل عنوان بريد إلكتروني صالحًا.",
+    "roleLabel": "الدور",
+    "sendInvite": "إرسال الدعوة",
+    "sending": "جارٍ الإرسال",
+    "invited": "أُرسلت الدعوة إلى {email}.",
+    "description": "من في مساحة العمل هذه وما يمكنهم فعله."
+  },
+  "agents": {
+    "heading": "الوكلاء المتصلون",
+    "description": "تصل الوكلاء مثل Claude Code إلى مساحة العمل هذه عبر MCP باستخدام مفتاح تنشئه هنا.",
+    "connect": "ربط وكيل",
+    "emptyTitle": "لا يوجد وكلاء متصلون",
+    "emptyDescription": "أنشئ مفتاحًا ليتمكّن وكيل من استخدام تطبيقات مساحة العمل هذه.",
+    "serverUrl": "عنوان الخادم",
+    "copy": "نسخ",
+    "copied": "تم النسخ",
+    "scopes": "الصلاحيات",
+    "scope": {
+      "read": "قراءة",
+      "write": "كتابة"
+    },
+    "allApps": "جميع التطبيقات",
+    "created": "أُنشئ",
+    "revoke": "إبطال",
+    "revokeFor": "إبطال {name}",
+    "revokeTitle": "إبطال {name}؟",
+    "revokeDescription": "يتوقف فورًا أي وكيل يستخدم هذا المفتاح.",
+    "revoking": "جارٍ الإبطال",
+    "createTitle": "ربط وكيل",
+    "createDescription": "يظهر المفتاح مرة واحدة فقط. احفظه في إعدادات الوكيل.",
+    "nameLabel": "الاسم",
+    "nameHint": "مثلًا، الجهاز أو الأداة التي يعمل عليها.",
+    "nameRequired": "أدخل اسمًا.",
+    "nameTooLong": "استخدم {max} حرفًا أو أقل.",
+    "scopeRequired": "اختر نوعًا واحدًا من الصلاحيات على الأقل.",
+    "appsLabel": "التطبيقات",
+    "appsHint": "اترك الكل دون تحديد للسماح بجميع تطبيقات مساحة العمل هذه.",
+    "create": "إنشاء مفتاح",
+    "creating": "جارٍ الإنشاء",
+    "keyTitle": "مفتاحك الجديد",
+    "keyWarning": "انسخه الآن. لن يظهر مرة أخرى.",
+    "keyLabel": "المفتاح",
+    "claudeCode": "إضافة إلى Claude Code",
+    "done": "تم",
+    "columns": {
+      "agent": "الوكيل",
+      "access": "الوصول",
+      "connected": "تاريخ الربط",
+      "actions": "إجراءات"
+    },
+    "access": {
+      "readWrite": "قراءة وكتابة",
+      "readOnly": "قراءة فقط",
+      "writeOnly": "كتابة فقط"
+    }
+  },
+  "unsubscribe": {
+    "metaTitle": "إلغاء الاشتراك",
+    "ready": {
+      "title": "إيقاف هذه الرسائل؟",
+      "description": "لن تصلك بعد الآن رسائل بريد إلكتروني من هذا التطبيق في مساحة العمل هذه. تبقى إشعاراته ظاهرة في Khizana."
+    },
+    "done": {
+      "title": "تم إلغاء اشتراكك",
+      "description": "لن نرسل إليك بريدًا إلكترونيًا من هذا التطبيق في مساحة العمل هذه بعد الآن. تبقى إشعاراته ظاهرة في Khizana."
+    },
+    "invalid": {
+      "title": "هذا الرابط لا يعمل",
+      "description": "ربما انتهت صلاحيته أو نُسخ ناقصًا. استخدم رابط إلغاء الاشتراك في رسالة أحدث من Khizana."
+    },
+    "limited": {
+      "title": "محاولات كثيرة جدًا",
+      "description": "انتظر دقيقة ثم حاول مرة أخرى."
+    },
+    "failed": {
+      "title": "تعذّر إلغاء اشتراكك",
+      "description": "تحقّق من اتصالك ثم حاول مرة أخرى."
+    },
+    "confirm": "إلغاء الاشتراك",
+    "confirming": "جارٍ إلغاء الاشتراك",
+    "retry": "حاول مرة أخرى"
+  }
+}

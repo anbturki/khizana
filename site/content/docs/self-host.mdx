@@ -1,0 +1,133 @@
+---
+title: Self-host
+description: Run Khizana, put it behind a proxy, back it up, upgrade it and remove it.
+---
+
+Khizana runs as three containers: the web app, the API and Postgres. Only the web app has a port, and it
+listens on `127.0.0.1`.
+
+## Where things are
+
+| What | Where |
+| --- | --- |
+| Settings and keys | `~/.khizana`, readable only by you |
+| Database | A Docker volume, `khizana-<id>_postgres` |
+| Uploaded files | A Docker volume, `khizana-<id>_files`, or your S3 bucket |
+| Database copies made before upgrades | `~/.khizana/backups` |
+
+Every installation has its own id. To keep a second one, give it another folder and port on every command:
+
+```bash
+npx khizana setup --dir ~/khizana-two --port 3970
+```
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `npx khizana status` | Shows the address and whether every part runs |
+| `npx khizana logs` | Shows the last log lines |
+| `npx khizana stop` | Stops it and keeps the data |
+| `npx khizana start` | Starts it, or applies a change in the settings |
+| `npx khizana backup`, `restore` | [Copies everything, or puts a copy back](#backup) |
+| `npx khizana sign-in-link` | Prints a one-time sign-in link. Add `--email <address>` for someone else |
+
+The containers start again with Docker, unless you stopped them.
+
+## Proxy
+
+To open Khizana from other devices, put a proxy with HTTPS in front of it on the same machine. With
+[Caddy](https://caddyserver.com), this is the whole configuration:
+
+```text title="Caddyfile"
+home.example.com {
+  reverse_proxy 127.0.0.1:3960
+}
+```
+
+Then tell Khizana its address. Links, sign-in and the address for agents are built from it:
+
+```bash
+npx khizana setup --yes --url https://home.example.com
+```
+
+From then on, open Khizana at that address only. Signing in at `localhost` no longer works.
+
+- The proxy must write the visitor's address in `X-Forwarded-For`. Caddy does so by itself. In nginx, add
+  `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`. Khizana slows down repeated sign-in attempts
+  by that address. Without the header from your proxy, a visitor can send a made-up one and avoid that limit.
+- Uploads go up to 25 MB, so the proxy must accept that size. In nginx, set `client_max_body_size 26m;`.
+- With another proxy or a CDN in front of the first one, list the addresses of the inner ones in
+  [`TRUSTED_PROXIES`](/docs/configuration#sign-in-and-sign-up). Otherwise all visitors count as one.
+- Everyone who can open the address sees the sign-in page. Keep sign-up closed: by default only the owner can
+  create an account.
+- For your devices only, a private network such as a VPN is safer than a public address.
+
+## Backup
+
+### A full backup
+
+```bash
+npx khizana backup --out /path/to/another/disk --keep 7
+```
+
+A backup is one folder with the database, the uploaded files, your settings and the keys that open the data.
+Keep it somewhere private. `--keep 7` deletes this Khizana's older backups there and keeps the last seven. Run
+it every day from your computer's scheduler, such as cron. The containers must be running.
+
+With files in an S3 bucket, the backup leaves them there. Back that bucket up at its provider.
+
+### Restore
+
+```bash
+npx khizana restore /path/to/another/disk/khizana-<time>
+```
+
+Restore only a backup you made yourself: a changed one can run commands inside the database container.
+
+This replaces everything in the installation with the backup. It first makes a backup of what it replaces, and
+says where. To move to another computer, run `setup` there, then `restore`. The other computer keeps its own
+address, email and storage settings, and people stay signed in.
+
+### Daily exports
+
+Khizana can also export each workspace every day at 03:00 UTC to an S3-compatible bucket. Setup does not ask
+about this. Set `BACKUP_TARGETS` to `s3` and fill in the [backup settings](/docs/configuration#backups). Use
+another bucket than the one for files.
+
+- An export holds what each app exports and the uploaded files. It does not hold accounts, members or settings.
+- `restore` does not read an export. You bring one back app by app, with **Import** in the app.
+- An export that fails is in the log only: `npx khizana logs`.
+- There is one folder for each day and one for each month. Khizana deletes nothing there, so add an expiry rule
+  to the bucket.
+
+## Upgrade
+
+```bash
+npx khizana@latest upgrade
+```
+
+It downloads the new version, copies the database to `~/.khizana/backups`, updates the database and starts.
+Uploaded files are not in that copy, and they are not changed.
+
+If the new version does not start, the command starts the version you had and says what went wrong.
+
+Khizana is alpha, so read the release notes first. There is no command to go back after an upgrade that worked.
+
+## Uninstall
+
+```bash
+npx khizana uninstall
+```
+
+This removes the containers. Your database, files and `~/.khizana` stay, and `npx khizana start` brings
+everything back.
+
+To delete the data too:
+
+```bash
+npx khizana uninstall --delete-data
+```
+
+This cannot be undone. It also deletes the database copies in `~/.khizana/backups`. Files in an S3 bucket,
+daily copies and downloaded images stay, so remove those yourself.

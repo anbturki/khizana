@@ -1,0 +1,2357 @@
+{
+  "common": {
+    "appName": "Khizana",
+    "language": "Language",
+    "cancel": "Cancel"
+  },
+  "states": {
+    "loading": "Loading",
+    "errorTitle": "Something went wrong",
+    "errorDescription": "We could not load this. Check your connection and try again.",
+    "retry": "Try again"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "This page does not exist, or it belongs to a workspace you are not a member of.",
+    "home": "Go to your workspace"
+  },
+  "home": {
+    "noWorkspaceTitle": "You have no workspace yet",
+    "noWorkspaceDescription": "Create one to install apps and connect agents.",
+    "title": "Home",
+    "greeting": {
+      "morning": "Good morning, {name}",
+      "afternoon": "Good afternoon, {name}",
+      "evening": "Good evening, {name}",
+      "welcome": "Welcome, {name}"
+    },
+    "searchIn": "Search everything in {workspace}",
+    "yourApps": "Your apps",
+    "yourSpaces": "Your spaces",
+    "addApp": "Add app",
+    "allApps": "All apps",
+    "needsAccess": "Needs access",
+    "noApps": "No apps yet. Add one to get started.",
+    "recentActivity": "Recent activity",
+    "allActivity": "See all activity",
+    "noActivity": "Nothing has happened here yet.",
+    "connectedAgents": "Connected agents",
+    "agentsNone": "No agent can reach this workspace yet.",
+    "agentsReadWrite": "Agents here can read and write.",
+    "agentsReadOnly": "Agents here can only read.",
+    "manageAgents": "Manage agents",
+    "searchShortcut": "Ctrl K",
+    "widgets": {
+      "homeLabel": "Your home",
+      "emptyTitle": "Your home is empty",
+      "emptyDescription": "Add the widgets you want to see here: cards, your apps, spaces and pages.",
+      "addWidget": "Add widget",
+      "addCurrentCards": "Add the current cards",
+      "customize": "Customize",
+      "customizeHint": "Move, resize or remove widgets. Changes save as you go.",
+      "done": "Done",
+      "notDone": "Not done",
+      "reset": "Reset home",
+      "resetTitle": "Reset your home?",
+      "resetDescription": "Your home goes back to how it started: your apps and the Add app tile. Other widgets come off; your apps, pages and spaces stay as they are.",
+      "moveEarlier": "Move {name} earlier",
+      "moveLater": "Move {name} later",
+      "moved": "{name} moved to position {position}",
+      "sizeOf": "Size of {name}",
+      "sizes": {
+        "s": "Small",
+        "m": "Medium",
+        "l": "Large"
+      },
+      "sizeShort": {
+        "s": "S",
+        "m": "M",
+        "l": "L"
+      },
+      "remove": "Remove",
+      "removeNamed": "Remove {name}",
+      "unavailable": "No longer available",
+      "unavailableDescription": "Its app, page or space is gone, or you can no longer open it.",
+      "hiddenValues": "Values from this app stay hidden until you ask.",
+      "showValues": "Show values",
+      "nothingYet": "Nothing here yet.",
+      "openPage": "Open page",
+      "openNotifications": "Open notifications",
+      "unreadNotifications": "Unread notifications",
+      "noReminders": "No reminder is switched on.",
+      "galleryTitle": "Add a widget",
+      "galleryDescription": "Choose what your home shows. Each one goes at the end; move it after.",
+      "galleryCards": "Cards",
+      "galleryAppWidgets": "From your apps",
+      "galleryAppTiles": "App tiles",
+      "gallerySpaces": "Space tiles",
+      "galleryPages": "Pages",
+      "searchPages": "Search for a page",
+      "pagesFound": "Matching pages",
+      "noPagesFound": "No page matches.",
+      "add": "Add",
+      "addNamed": "Add {name}",
+      "onHome": "On home",
+      "onHomeNamed": "{name} is on home",
+      "cards": {
+        "greeting": "Greeting",
+        "search": "Search",
+        "recent_activity": "Recent activity",
+        "connected_agents": "Connected agents",
+        "notifications": "Notifications",
+        "reminders_due": "Reminders due",
+        "app_launcher": "Your apps",
+        "spaces": "Your spaces"
+      },
+      "resized": "{name} is now {size}",
+      "removed": "{name} removed",
+      "emptyPage": "This page is empty.",
+      "unavailableKinds": {
+        "host_card": "Unavailable card",
+        "app_widget": "Unavailable app widget",
+        "app_tile": "Unavailable tile",
+        "page": "Unavailable page"
+      }
+    }
+  },
+  "signIn": {
+    "failed": {
+      "title": "You are not signed in",
+      "usedLink": "This link was used already, or it is too old. Get a new one and open it once.",
+      "refused": "This address may not create an account here. Ask the owner for an invitation.",
+      "other": "Something went wrong. Try again, and give this code when you report it: {code}",
+      "back": "Back to sign-in"
+    },
+    "noEmail": {
+      "title": "Open your sign-in link",
+      "description": "Email is not set up here, so no code can be sent. On the computer Khizana runs on, run this command and open the link it prints."
+    },
+    "metaTitle": "Sign in",
+    "title": "Sign in to Khizana",
+    "description": "Continue with Google, or get a one-time code by email.",
+    "descriptionGoogle": "Continue with your Google account.",
+    "descriptionCode": "Get a one-time code by email.",
+    "descriptionLink": "Get a sign-in link by email.",
+    "descriptionGoogleOrLink": "Continue with Google, or get a sign-in link by email.",
+    "or": "or",
+    "emailLabel": "Email",
+    "invalidEmail": "Enter a valid email address.",
+    "sendCode": "Send me a code",
+    "sendLink": "Email me a sign-in link instead",
+    "sendLinkOnly": "Email me a sign-in link",
+    "checkEmail": "Check your email",
+    "codeSentTo": "Enter the code we sent to <b>{email}</b>.",
+    "codeLabel": "Sign-in code",
+    "verify": "Sign in",
+    "verifying": "Signing in",
+    "resend": "Resend code",
+    "resendIn": "Resend code in {seconds}s",
+    "codeResent": "We sent a new code.",
+    "changeEmail": "Use a different email",
+    "linkSentTo": "We sent a sign-in link to <b>{email}</b>. Open it on this device to continue."
+  },
+  "shell": {
+    "apps": "Apps",
+    "activity": "Activity",
+    "settings": "Settings",
+    "switcherLabel": "Switch workspace, current: {name}",
+    "switcherHeading": "Workspaces",
+    "personal": "Personal",
+    "current": "Current workspace",
+    "newWorkspace": "New workspace",
+    "accountLabel": "Account menu for {name}",
+    "signOut": "Sign out",
+    "signingOut": "Signing out",
+    "home": "Home",
+    "pages": "Pages",
+    "search": "Search",
+    "notifications": "Notifications",
+    "mainNav": "Main",
+    "you": "You",
+    "unreadCount": "{count} unread",
+    "notificationsUnread": "Notifications, {count} unread",
+    "skipToContent": "Skip to content"
+  },
+  "createWorkspace": {
+    "title": "New workspace",
+    "description": "A shared space with its own apps, members and activity.",
+    "nameLabel": "Name",
+    "nameRequired": "Enter a name.",
+    "nameTooLong": "Use {max} characters or fewer.",
+    "submit": "Create workspace",
+    "pending": "Creating"
+  },
+  "apps": {
+    "title": "Apps",
+    "description": "Add apps to {workspace}. You choose what each one can reach.",
+    "emptyTitle": "No apps available yet",
+    "emptyDescription": "Apps offered here will show up in this list.",
+    "ownerOnly": "Only owners can install and change apps.",
+    "status": {
+      "installed": "Installed",
+      "disabled": "Disabled",
+      "uninstalled": "Not installed",
+      "purge_pending": "Data deletion pending",
+      "purged": "Not installed",
+      "needs_consent": "Needs access"
+    },
+    "install": "Install",
+    "enable": "Enable",
+    "disable": "Disable",
+    "uninstall": "Uninstall",
+    "actionsFor": "Actions for {name}",
+    "installTitle": "Install {name}",
+    "installDescription": "Choose who can use it and what it may do in this workspace.",
+    "installing": "Installing",
+    "audience": "Who can use it",
+    "audienceOptions": {
+      "all_members": "Everyone in the workspace",
+      "owners_only": "Owners only"
+    },
+    "activation": "How members get it",
+    "activationOptions": {
+      "opt_in": "Members turn it on themselves",
+      "default_on": "On for everyone, members can hide it",
+      "required": "Always on for everyone"
+    },
+    "permissions": "Permissions",
+    "requiredPermission": "Required",
+    "noPermissions": "This app asks for no permissions.",
+    "permission": {
+      "searchWrite": "Add its items to workspace search",
+      "referencesRead": "Read links between items",
+      "referencesWrite": "Create and remove links between items",
+      "filesRead": "Read its own files",
+      "filesWrite": "Save and delete its own files, including ones members upload to it",
+      "notifySend": "Send notifications to workspace members",
+      "schedulerWrite": "Schedule its tasks to run later",
+      "eventsPublish": "Let other apps know when something happens in it",
+      "remindersWrite": "Mark its reminders done for the day",
+      "reviewWrite": "Keep your review schedule for its items",
+      "aiJudge": "Send text you type to a model for a structure check",
+      "recordsWrite": "Keep its own data in your workspace",
+      "spacesWrite": "Create and manage its own page spaces",
+      "emailReceive": "Receive email on its own addresses",
+      "emailSend": "Send email from its own addresses"
+    },
+    "uninstallTitle": "Uninstall {name}?",
+    "uninstallDescription": "Members lose access to it straight away. You can install it again later.",
+    "uninstalling": "Uninstalling",
+    "deleteData": {
+      "title": "Delete the data of {name}?",
+      "titleInstalled": "Uninstall {name} and delete its data?",
+      "description": "Everything {name} keeps in this workspace is deleted in {days} days. Until then you can keep it.",
+      "typeToConfirm": "Type {name} to confirm",
+      "aboutLabel": "About deleting app data",
+      "about": "Its saved items, search entries, files and its own links go. Links other items have to it show as deleted. Pages stay. Installing it again starts empty.",
+      "confirm": "Delete data",
+      "deleting": "Deleting",
+      "open": "Delete data",
+      "openNamed": "Delete the data of {name}",
+      "pending": "Deleting data on {when}",
+      "keep": "Keep data",
+      "keepNamed": "Keep the data of {name}"
+    },
+    "add": "Add",
+    "addNamed": "Add {name}",
+    "review": "Review",
+    "reviewNamed": "Review access for {name}",
+    "needsAccessTo": "Needs access: {permissions}",
+    "open": "Open",
+    "openStandalone": "Open in its own page",
+    "permissionInfo": {
+      "searchWrite": {
+        "title": "Search",
+        "detail": "Show {app} items in {workspace} search."
+      },
+      "referencesRead": {
+        "title": "Read links",
+        "detail": "See how {app} items link to other items."
+      },
+      "referencesWrite": {
+        "title": "Links",
+        "detail": "Let other apps link to {app} items."
+      },
+      "filesRead": {
+        "title": "Files",
+        "detail": "Read files saved in {app}."
+      },
+      "filesWrite": {
+        "title": "Save files",
+        "detail": "Save and delete files, including ones you upload to {app}."
+      },
+      "notifySend": {
+        "title": "Notifications",
+        "detail": "Send you reminders and alerts."
+      },
+      "schedulerWrite": {
+        "title": "Scheduled tasks",
+        "detail": "Run its tasks later, on a schedule."
+      },
+      "eventsPublish": {
+        "title": "Updates for other apps",
+        "detail": "Tell other apps when something changes in {app}."
+      },
+      "remindersWrite": {
+        "title": "Reminder state",
+        "detail": "Tell Khizana when you have done what {app} reminds you about."
+      },
+      "reviewWrite": {
+        "title": "Review schedule",
+        "detail": "Keep track of when each item in {app} is due for you to review."
+      },
+      "aiJudge": {
+        "title": "Structure check",
+        "detail": "Send text you type in {app} to an AI model for advice on it. Nothing is stored."
+      },
+      "recordsWrite": {
+        "title": "App data",
+        "detail": "Store what {app} needs to remember in your workspace. Your own progress stays yours."
+      },
+      "spacesWrite": {
+        "title": "Page spaces",
+        "detail": "Create and manage the page spaces {app} keeps for its items. It cannot reach your other spaces."
+      },
+      "emailReceive": {
+        "title": "Receive email",
+        "detail": "Receive mail sent to addresses {app} gives out on your workspace's domains."
+      },
+      "emailSend": {
+        "title": "Send email",
+        "detail": "Send mail from addresses {app} gives out on your workspace's domains."
+      }
+    },
+    "openNamed": "Open {name} in a new tab"
+  },
+  "review": {
+    "title": "Review access for {name}",
+    "descriptionOwner": "{name} works inside {workspace}. You decide what it can reach.",
+    "descriptionMember": "{name} works inside {workspace}. Owners decide what it can reach.",
+    "pausedOwner": "Version {version} needs {count, plural, one {one more permission} other {# more permissions}}. {name} stays paused until you allow it.",
+    "pausedMember": "Version {version} needs {count, plural, one {one more permission} other {# more permissions}}. {name} stays paused until an owner allows it.",
+    "required": "Required",
+    "optional": "Optional",
+    "optionalEditable": "Optional, change any time",
+    "granted": "Granted",
+    "new": "New",
+    "allow": "Allow and continue",
+    "save": "Save",
+    "saving": "Saving",
+    "cancel": "Cancel",
+    "close": "Close"
+  },
+  "appOptions": {
+    "label": "Options for {name}",
+    "hide": {
+      "title": "Hide from my navigation",
+      "detail": "Access stays the same. Hidden from your menus, agent tools and Telegram.",
+      "locked": "Your workspace owner requires {name}."
+    },
+    "show": {
+      "title": "Show in my navigation",
+      "detail": "Put {name} back in your menus, agent tools and Telegram."
+    },
+    "permissions": {
+      "title": "Permissions",
+      "detail": "See and change what {name} can reach.",
+      "detailMember": "See what {name} can reach."
+    },
+    "turnOff": {
+      "title": "Turn off for everyone",
+      "detail": "Nobody can open {name} until an owner turns it back on."
+    },
+    "turnOn": {
+      "title": "Turn on",
+      "detail": "Members can open {name} again."
+    },
+    "uninstall": {
+      "title": "Uninstall",
+      "detail": "Owners only. Members lose access straight away."
+    },
+    "deleteData": {
+      "title": "Uninstall and delete data",
+      "detail": "Owners only. Its data is deleted after a grace period you can still cancel."
+    }
+  },
+  "addApps": {
+    "title": "Add apps",
+    "description": "Add apps to {workspace}. You choose what each one can reach.",
+    "close": "Close",
+    "searchLabel": "Search apps",
+    "filterLabel": "Filter apps",
+    "filter": {
+      "all": "All",
+      "available": "Available",
+      "installed": "Installed",
+      "needs_access": "Needs access"
+    },
+    "noMatch": "No apps match",
+    "noMatchDescription": "Try another word or filter.",
+    "backToList": "All apps",
+    "version": "Version {version}",
+    "needs": "Needs",
+    "canAlso": "Can also, if you allow",
+    "agentsCan": "What agents can do",
+    "toolDestructive": "Deletes",
+    "toolAccess": {
+      "read": "Reads",
+      "write": "Changes"
+    },
+    "reviewAccess": "Review access",
+    "addTo": "Add to {workspace}",
+    "count": "{count, plural, one {# app} other {# apps}}",
+    "footerHint": "Add one to see what it can reach",
+    "action": {
+      "open": "Open",
+      "review": "Review",
+      "add": "Add"
+    },
+    "actionNamed": {
+      "open": "Open {name}",
+      "review": "Review access for {name}",
+      "add": "Add {name}"
+    }
+  },
+  "spotlight": {
+    "title": "Search",
+    "inputLabel": "Search everything in {workspace}",
+    "placeholder": "Search apps, items and pages",
+    "escKey": "Esc",
+    "enterKey": "Enter",
+    "appKind": "App",
+    "idle": "Type to search apps, items and pages.",
+    "searching": "Searching",
+    "noResults": "No results for {query}",
+    "hintMove": "Move",
+    "hintOpen": "Open",
+    "hintClose": "Close",
+    "groups": {
+      "label": "Results",
+      "recent": "Recent searches",
+      "apps": "Apps",
+      "items": "In your apps",
+      "goto": "Go to"
+    },
+    "goto": {
+      "home": "Home",
+      "activity": "Activity",
+      "notifications": "Notifications",
+      "apps": "Apps",
+      "members": "Settings: members",
+      "agents": "Settings: connected agents"
+    },
+    "scope": "In {workspace}",
+    "preview": "Preview",
+    "details": "Details",
+    "recentSub": "Recent search",
+    "gotoSub": "Page",
+    "upKey": "↑",
+    "downKey": "↓",
+    "count": "{count, plural, one {# result} other {# results}}",
+    "appState": {
+      "available": "App, available to add",
+      "installed": "App, installed",
+      "needs_access": "App, needs access"
+    },
+    "close": "Close search"
+  },
+  "pages": {
+    "title": "Pages",
+    "home": {
+      "filter": "Filter pages",
+      "kind": "Kind",
+      "kinds": {
+        "all": "All",
+        "doc": "Docs",
+        "canvas": "Canvases"
+      },
+      "newSpace": "New space",
+      "newPageIn": "New page in {space}",
+      "expand": "Show pages in {space}",
+      "collapse": "Hide pages in {space}",
+      "pageCount": "{count, plural, one {# page} other {# pages}}",
+      "showMore": "Show {count} more",
+      "you": "You",
+      "spaceFailed": "These pages did not load.",
+      "noMatch": "No pages match",
+      "noMatchDescription": "Try another word or kind."
+    },
+    "emptyTitle": "No spaces yet",
+    "emptyDescription": "A space holds a tree of pages. Name one to start.",
+    "spaceName": "Space name",
+    "spaceNamePlaceholder": "Notes",
+    "createSpace": "Create space",
+    "creatingSpace": "Creating",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "It may have been moved to the trash, or it belongs to another workspace.",
+    "backToPages": "All spaces",
+    "treeLabel": "Pages in {space}",
+    "newPage": "New page",
+    "newPageKind": "Choose a kind of page",
+    "addSubpage": "Add a page inside",
+    "untitled": "Untitled",
+    "titleLabel": "Page title",
+    "breadcrumbs": "Page path",
+    "editorLabel": "Page body",
+    "unsupportedBlock": "This block needs an app that is not installed. It is kept as it is.",
+    "dragHandle": "Drag to move this block. From the keyboard, Ctrl+Shift+Up or Down (Cmd on a Mac) moves the block the cursor is in",
+    "addBlock": "Add a block below",
+    "slashMenu": "Insert a block",
+    "slashEmpty": "No block matches",
+    "save": {
+      "idle": "",
+      "pending": "Unsaved changes",
+      "saving": "Saving",
+      "saved": "Saved",
+      "conflict": "Not saved",
+      "failed": "Could not save"
+    },
+    "retrySave": "Try again",
+    "conflictTitle": "This page changed somewhere else",
+    "conflictDescription": "Someone saved a newer version while you were editing. Load theirs, or keep yours and replace it.",
+    "loadLatest": "Load the latest",
+    "keepMine": "Keep my version",
+    "inTrashTitle": "This page is in the trash",
+    "inTrashDescription": "You can read it here. Restore it to edit it again.",
+    "history": "History",
+    "moreActions": "More actions",
+    "openTree": "Pages in this space",
+    "collapseTree": "Hide the page tree",
+    "expandTree": "Show the page tree",
+    "outline": "On this page",
+    "updated": "Updated {when}",
+    "readingTime": "{minutes, plural, one {# min read} other {# min read}}",
+    "textCount": "{words, plural, one {# word} other {# words}}, {characters, plural, one {# character} other {# characters}}",
+    "linkedFrom": "Linked from {count, plural, one {# page} other {# pages}}",
+    "mode": {
+      "label": "Page mode",
+      "read": "Read",
+      "edit": "Edit",
+      "done": "Done"
+    },
+    "display": {
+      "open": "Page display",
+      "title": "Page display",
+      "scope": {
+        "label": "Apply to",
+        "page": "This page",
+        "all": "All pages"
+      },
+      "reading": "Reading",
+      "show": "Show",
+      "opening": "Opening",
+      "textSize": {
+        "label": "Text size",
+        "small": "Small",
+        "medium": "Medium",
+        "large": "Large",
+        "short": {
+          "small": "S",
+          "medium": "M",
+          "large": "L"
+        }
+      },
+      "typeface": {
+        "label": "Typeface",
+        "sans": "Sans",
+        "serif": "Serif",
+        "mono": "Mono"
+      },
+      "width": {
+        "label": "Content width",
+        "narrow": "Narrow",
+        "wide": "Wide",
+        "full": "Full"
+      },
+      "sections": {
+        "showOutline": {
+          "label": "Outline",
+          "hint": "Section links on the right"
+        },
+        "showDetails": {
+          "label": "Page details",
+          "hint": "Updated time, reading time and links"
+        },
+        "showBacklinks": {
+          "label": "Backlinks",
+          "hint": "Pages that link here"
+        }
+      },
+      "openIn": {
+        "label": "Open pages in",
+        "hint": "Switch any time with Read and Edit"
+      },
+      "appliesTo": {
+        "page": "Applies to this page only",
+        "all": "Applies to pages without their own settings"
+      },
+      "reset": "Reset to defaults"
+    },
+    "tools": {
+      "label": "Formatting",
+      "undo": "Undo",
+      "redo": "Redo",
+      "blockType": "Block type",
+      "blockTypeOf": "Block type: {kind}",
+      "bold": "Bold",
+      "italic": "Italic",
+      "code": "Inline code",
+      "link": "Link",
+      "linkAddress": "Link address",
+      "linkPlaceholder": "https://example.com",
+      "applyLink": "Apply",
+      "removeLink": "Remove link",
+      "bulletList": "Bulleted list",
+      "taskList": "Checklist",
+      "blockquote": "Quote",
+      "insertFile": "Insert an image or file",
+      "mention": "Mention a page",
+      "underline": "Underline",
+      "textStyle": "Text style",
+      "subscript": "Subscript",
+      "superscript": "Superscript",
+      "textColor": "Text colour",
+      "highlight": "Highlight",
+      "noTone": "No colour",
+      "tones": {
+        "slate": "Slate",
+        "teal": "Teal",
+        "indigo": "Indigo",
+        "amber": "Amber",
+        "olive": "Olive",
+        "rose": "Rose"
+      }
+    },
+    "historyTitle": "Page history",
+    "historyDescription": "Saved versions of this page, newest first. Restoring one saves it as the newest version, so it can be undone.",
+    "noVersions": "No saved versions yet",
+    "versionNumber": "Version {version}",
+    "currentVersion": "Current",
+    "restoreVersion": "Restore version {version}",
+    "mentionMenu": "Mention a page",
+    "mentionEmpty": "No page matches",
+    "dates": {
+      "today": "Today, {date}",
+      "tomorrow": "Tomorrow, {date}",
+      "yesterday": "Yesterday, {date}"
+    },
+    "emojiMenu": "Emoji",
+    "emojiEmpty": "No emoji matches",
+    "tocEmpty": "Add headings to build the table of contents.",
+    "codeBlock": {
+      "language": "Code language",
+      "plain": "Plain text",
+      "copy": "Copy code",
+      "copied": "Copied"
+    },
+    "image": {
+      "tools": "Image tools",
+      "caption": "Caption",
+      "sizes": {
+        "small": "Small",
+        "medium": "Medium",
+        "full": "Full width"
+      }
+    },
+    "find": {
+      "label": "Find and replace",
+      "find": "Find",
+      "replaceWith": "Replace with",
+      "previous": "Previous match",
+      "next": "Next match",
+      "close": "Close find and replace",
+      "replace": "Replace",
+      "replaceAll": "Replace all",
+      "none": "No results",
+      "position": "{current} of {count}"
+    },
+    "backlinks": "Linked from",
+    "uploadFile": "Choose a file",
+    "uploading": "Uploading",
+    "rowActions": "Actions for {title}",
+    "move": {
+      "up": "Move up",
+      "down": "Move down",
+      "indent": "Move into the page above",
+      "outdent": "Move out one level"
+    },
+    "moveToTrash": "Move to trash",
+    "pin": "Pin {space} to home",
+    "spaceSettings": "Settings for {space}",
+    "settingsTitle": "{space} settings",
+    "settingsDescription": "How the space looks on home and where it opens.",
+    "deleteSpace": {
+      "action": "Delete space",
+      "title": "Delete {space}?",
+      "description": "{space} and all its pages move to the trash. You can restore them from the trash.",
+      "confirm": "Move to trash",
+      "deleting": "Deleting"
+    },
+    "saveSettings": "Save",
+    "savingSettings": "Saving",
+    "spaceIcon": "Icon",
+    "spaceIconPlaceholder": "An emoji, for example 📓",
+    "accent": "Colour",
+    "accents": {
+      "teal": "Teal",
+      "indigo": "Indigo",
+      "amber": "Amber",
+      "olive": "Olive",
+      "rose": "Rose",
+      "slate": "Slate"
+    },
+    "landingPage": "Opens on",
+    "landingRoot": "The space's first page",
+    "trashTitle": "Trash",
+    "trashDescription": "Restoring a page brings back the pages that went to the trash with it.",
+    "trashEmpty": "The trash is empty",
+    "trashEmptyDescription": "Pages you move to the trash wait here until you restore them.",
+    "archivedOn": "Moved to the trash on {date}",
+    "restore": "Restore",
+    "restoreTitled": "Restore {title}",
+    "blocks": {
+      "paragraph": "Text",
+      "heading1": "Heading 1",
+      "heading2": "Heading 2",
+      "heading3": "Heading 3",
+      "bulletList": "Bulleted list",
+      "orderedList": "Numbered list",
+      "taskList": "Checklist",
+      "blockquote": "Quote",
+      "codeBlock": "Code",
+      "horizontalRule": "Divider",
+      "callout": {
+        "info": "Callout",
+        "warning": "Warning callout",
+        "success": "Success callout",
+        "danger": "Danger callout",
+        "tone": "Callout tone"
+      },
+      "tableOfContents": "Table of contents",
+      "image": "Image",
+      "file": "File",
+      "table": "Table",
+      "embed": "Embed a page"
+    },
+    "table": {
+      "tools": "Table tools",
+      "addRow": "Add row below",
+      "deleteRow": "Delete row",
+      "addColumn": "Add column to the right",
+      "deleteColumn": "Delete column",
+      "headerRow": "Header row",
+      "deleteTable": "Delete table"
+    },
+    "embed": {
+      "saving": "Saving...",
+      "loading": "Loading the embedded page",
+      "unavailable": "This page is no longer available",
+      "failed": "This embed could not be loaded",
+      "versionGone": "The pinned version of this page is no longer kept",
+      "targetGone": "The board or section this embed showed is gone",
+      "switchToLatest": "Switch to latest",
+      "showWholePage": "Show the whole page",
+      "pinned": "Pinned v{version}",
+      "latest": "Latest",
+      "stale": "v{version}, latest is v{latest}",
+      "updateToLatest": "Update to latest",
+      "pinCurrent": "Pin to current version",
+      "alwaysLatest": "Always show latest",
+      "open": "Open",
+      "openTitled": "Open {title}",
+      "boardFrame": "{board} board of {title}",
+      "wholePage": "Whole page",
+      "truncated": "Open the page to read the rest",
+      "pickPage": "Embed a page",
+      "pickTarget": "Choose what to show",
+      "pickEmpty": "Nothing matches",
+      "loadingTargets": "Loading",
+      "firstBoard": "First board",
+      "wholePageExcerpt": "Whole page excerpt",
+      "limit": "A page holds at most {max} embeds",
+      "usedIn": "Used in"
+    },
+    "kinds": {
+      "doc": {
+        "label": "Document"
+      },
+      "canvas": {
+        "label": "Canvas"
+      }
+    },
+    "canvas": {
+      "boards": "Boards",
+      "untitledBoard": "Untitled board",
+      "newBoardTitle": "Board {number}",
+      "preview": "Preview of the {board} board",
+      "details": "Page details",
+      "kind": "Kind",
+      "boardCount": "Boards",
+      "version": "Version",
+      "updated": "Updated",
+      "tools": "Canvas tools",
+      "tool": "{tool} ({key})",
+      "toolNames": {
+        "select": "Select",
+        "hand": "Hand",
+        "text": "Text",
+        "rectangle": "Rectangle",
+        "ellipse": "Ellipse",
+        "line": "Line",
+        "image": "Image",
+        "note": "Note"
+      },
+      "board": "Board",
+      "boardLimit": "A page holds up to {max} boards",
+      "copyTitle": "{title} copy",
+      "play": "Play",
+      "undo": "Undo",
+      "redo": "Redo",
+      "zoom": "Zoom",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "zoomLevel": "{percent}%",
+      "fit": "Fit",
+      "fitHint": "Fit every board in view (0)",
+      "stage": "Canvas",
+      "layers": "Layers",
+      "frameSize": "{w} x {h}",
+      "properties": "Properties",
+      "propertyTabs": "Properties view",
+      "propertyTab": {
+        "design": "Design",
+        "html": "HTML"
+      },
+      "boardSection": "Board",
+      "editContent": "Edit content",
+      "elementHint": "Click an element in the board to select it. Double-click text to type in place. Esc goes back to the canvas.",
+      "frame": "Frame",
+      "presets": {
+        "desktop": "Desktop",
+        "tablet": "Tablet",
+        "mobile": "Mobile"
+      },
+      "arrange": "Arrange",
+      "duplicate": "Duplicate",
+      "boardTitle": "Board title",
+      "width": "Width",
+      "height": "Height",
+      "frameRange": "A whole number from {min} to {max}",
+      "move": {
+        "up": "Move up",
+        "down": "Move down"
+      },
+      "removeBoard": "Remove board",
+      "boardHtml": "Board HTML",
+      "sharedStyles": "Shared styles",
+      "sourceFull": "At the limit of {max} characters",
+      "elementPath": "Element path",
+      "elementTag": "{tag} · {w} x {h}",
+      "text": "Text",
+      "textContent": "Text content",
+      "styleGroups": {
+        "type": "Type",
+        "layout": "Size and layout",
+        "colour": "Colour"
+      },
+      "styles": {
+        "font-size": "Font size",
+        "font-weight": "Font weight",
+        "color": "Text colour",
+        "background-color": "Background",
+        "width": "Width",
+        "height": "Height",
+        "margin": "Margin",
+        "padding": "Padding"
+      },
+      "styleShort": {
+        "font-size": "Sz",
+        "font-weight": "Wt",
+        "color": "Tx",
+        "background-color": "Bg",
+        "width": "W",
+        "height": "H",
+        "margin": "M",
+        "padding": "P"
+      },
+      "removeElement": "Delete element",
+      "backToCanvas": "Canvas",
+      "playPosition": "{board}, board {number} of {count}",
+      "playDot": "Board {number}: {board}",
+      "previousBoard": "Previous board",
+      "nextBoard": "Next board",
+      "closePlay": "Close",
+      "shapes": "Shapes",
+      "newText": "Text",
+      "note": "Note",
+      "notePlaceholder": "Write a note",
+      "noteHint": "Double-click the note on the canvas to write in it.",
+      "noteColour": "Note colour",
+      "noteColours": {
+        "yellow": "Yellow",
+        "pink": "Pink",
+        "blue": "Blue",
+        "green": "Green",
+        "violet": "Violet"
+      },
+      "removeNote": "Delete note",
+      "noteLimit": "A page holds up to {max} notes",
+      "link": "Link",
+      "linkEnds": "From {from} to {to}",
+      "linkLabel": "Label",
+      "removeLink": "Delete link",
+      "selectedCount": "{count} selected",
+      "align": {
+        "left": "Align left edges",
+        "centre": "Align centres",
+        "right": "Align right edges",
+        "top": "Align top edges",
+        "middle": "Align middles",
+        "bottom": "Align bottom edges"
+      },
+      "distribute": {
+        "horizontal": "Space across",
+        "vertical": "Space down"
+      },
+      "tweaks": "Tweaks",
+      "tweakLabel": "Value of {name}",
+      "export": "Download",
+      "exportBoardPng": "Selected board as PNG",
+      "exportCanvasPng": "Whole canvas as PNG",
+      "exportCanvasSvg": "Whole canvas as SVG",
+      "exportFailed": {
+        "tainted": "This browser will not turn the canvas into a PNG. Download it as SVG instead.",
+        "decode": "The picture could not be drawn. Download it as SVG instead."
+      },
+      "imageRefused": {
+        "wrongType": "Pick a PNG, JPEG, GIF or WebP picture.",
+        "tooLarge": "That picture is too large for a board: about {max} KB at most.",
+        "unreadable": "That picture could not be read."
+      },
+      "imagePlace": "Click or drag inside a board to place the picture.",
+      "dismiss": "Dismiss",
+      "nextSteps": "Next steps"
+    }
+  },
+  "activity": {
+    "title": "Activity",
+    "description": "What people and agents did in this workspace.",
+    "emptyTitle": "No activity yet",
+    "emptyDescription": "Installs, invitations and agent actions will show up here.",
+    "loadMore": "Load more",
+    "loadingMore": "Loading more",
+    "failed": "Failed",
+    "actorKind": {
+      "user": "Person",
+      "system": "System",
+      "mcp_client": "Agent",
+      "telegram": "Telegram",
+      "job": "Background job"
+    },
+    "summary": "{today} today, {failed} failed",
+    "you": "You",
+    "untitled": "Untitled",
+    "inSpace": "in {space}",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "noMatch": "Nothing matches",
+    "noMatchDescription": "Try other filters, or load older activity.",
+    "reportedAs": "Reported as {name} {version}",
+    "sources": {
+      "web": "Web",
+      "mcp": "MCP",
+      "telegram": "Telegram",
+      "api": "API",
+      "job": "Job",
+      "email": "Email"
+    },
+    "agentKinds": {
+      "claude": "Claude",
+      "claude-code": "Claude Code",
+      "codex": "Codex",
+      "chatgpt": "ChatGPT",
+      "other": "Agent"
+    },
+    "filters": {
+      "search": "Search activity",
+      "who": "Who",
+      "whoOptions": {
+        "all": "All",
+        "me": "Me",
+        "agents": "Agents"
+      },
+      "channel": "Channel",
+      "app": "App",
+      "result": "Result",
+      "when": "When",
+      "any": "All",
+      "results": {
+        "success": "Succeeded",
+        "failure": "Failed"
+      },
+      "whenOptions": {
+        "day": "24 hours",
+        "week": "7 days",
+        "month": "30 days",
+        "all": "All time"
+      }
+    },
+    "details": {
+      "reportedAs": "Reported as",
+      "unverified": "(not verified)",
+      "connection": "Connection",
+      "channel": "Channel",
+      "app": "App",
+      "event": "Event",
+      "when": "When",
+      "target": "Target",
+      "openPage": "Open page",
+      "copyId": "Copy id",
+      "copied": "Copied"
+    },
+    "actions": {
+      "pageCreated": "created",
+      "pageUpdated": "edited",
+      "pageMoved": "moved",
+      "pageReordered": "reordered",
+      "pageArchived": "moved to the trash",
+      "pageRestored": "restored",
+      "pageVersionRestored": "restored an older version of",
+      "spaceCreated": "created the space",
+      "spaceUpdated": "changed the settings of",
+      "spaceDeleted": "deleted the space",
+      "spacePinned": "pinned",
+      "spaceUnpinned": "unpinned",
+      "spacePinsReordered": "reordered pinned spaces",
+      "appInstalled": "installed {app}",
+      "appEnabled": "turned on {app}",
+      "appDisabled": "turned off {app}",
+      "appUninstalled": "removed {app}",
+      "appPurgeScheduled": "asked to delete the data of {app}",
+      "appPurgeCancelled": "kept the data of {app}",
+      "appPurged": "deleted the data of {app}",
+      "appConfigured": "changed the settings of {app}",
+      "appShown": "showed {app}",
+      "appHidden": "hid {app}",
+      "appPermissionsGranted": "gave {app} more access",
+      "appPermissionsRevoked": "took access from {app}",
+      "linkCreated": "added a link",
+      "linkDeleted": "removed a link",
+      "linkMentionsSynced": "updated the mentions in",
+      "linkTargetTombstoned": "marked a linked item as gone",
+      "workspaceCreated": "created the workspace",
+      "memberInvited": "invited a member",
+      "memberRoleChanged": "changed a member's role",
+      "memberRemoved": "removed a member",
+      "memberLeft": "left the workspace",
+      "memberTimeZoneChanged": "changed their time zone",
+      "telegramCodeIssued": "asked for a Telegram link code",
+      "telegramLinked": "linked Telegram",
+      "telegramUnlinked": "unlinked Telegram",
+      "reminderUpdated": "set a reminder",
+      "reminderSatisfied": "completed a reminder",
+      "reviewRecorded": "recorded a review",
+      "reviewForgotten": "forgot a review",
+      "reviewReset": "reset reviews",
+      "recordsWritten": "saved records in {app}",
+      "recordsDeleted": "deleted records in {app}",
+      "aiJudged": "had an answer checked in {app}",
+      "dataExported": "exported data",
+      "dataImported": "imported data",
+      "connectionCreated": "connected an agent",
+      "connectionRevoked": "disconnected an agent",
+      "toolCalled": "used {tool}",
+      "fileUploaded": "uploaded a file",
+      "fileSaved": "saved a file",
+      "fileAttached": "attached a file",
+      "fileDeleted": "deleted a file",
+      "notificationSettingChanged": "changed a notification setting",
+      "notificationUnsubscribed": "unsubscribed from emails",
+      "homeWidgetsAdded": "added widgets to home",
+      "homeWidgetArranged": "rearranged home",
+      "homeWidgetRemoved": "removed a widget from home",
+      "homeReset": "reset home",
+      "homeInitialized": "set up home",
+      "jobSucceeded": "ran a job",
+      "jobFailed": "had a job fail",
+      "jobSkipped": "skipped a job",
+      "scheduleCreated": "scheduled a job",
+      "scheduleReplaced": "rescheduled a job",
+      "scheduleCancelled": "cancelled a schedule",
+      "pushSubscribed": "turned on push notifications for a browser",
+      "pushSubscriptionsListed": "viewed their push notification browsers",
+      "pushSubscriptionRevoked": "turned off push notifications for a browser"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "description": "What apps sent you in this workspace.",
+    "emptyTitle": "No notifications",
+    "emptyDescription": "When an app has something for you, it shows up here.",
+    "unread": "unread"
+  },
+  "settings": {
+    "title": "Settings",
+    "close": "Close settings",
+    "back": "Back to settings",
+    "backTo": "Back to {section}",
+    "navLabel": "Settings sections",
+    "searchLabel": "Search settings",
+    "searchPlaceholder": "Search",
+    "groups": {
+      "workspace": "Workspace",
+      "account": "Account"
+    },
+    "sections": {
+      "general": "General",
+      "members": "Members",
+      "agents": "Connected agents",
+      "integrations": "Integrations",
+      "telegram": "Telegram",
+      "profile": "Profile",
+      "notifications": "Notifications",
+      "appearance": "Appearance"
+    },
+    "general": {
+      "title": "General",
+      "description": "This workspace and your place in it.",
+      "personal": "Personal workspace",
+      "shared": "Shared workspace",
+      "role": "Your role",
+      "roleDetail": "What you can change here.",
+      "install": {
+        "title": "Install Khizana",
+        "detail": "Add Khizana to this device's home screen or desktop and open it like an app.",
+        "button": "Install",
+        "installedDetail": "Khizana is installed on this device.",
+        "iosDetail": "In Safari, tap Share, then Add to Home Screen."
+      }
+    },
+    "profile": {
+      "title": "Profile",
+      "description": "How you appear in Khizana.",
+      "email": "Email"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Where each app can reach you in this workspace.",
+      "emptyTitle": "No apps send notifications",
+      "emptyDescription": "Apps you can open here will show up with their channels.",
+      "toggleLabel": "{app}: {channel}",
+      "toggleCategoryLabel": "{app}, {category}: {channel}",
+      "categories": {
+        "general": "Updates from the app",
+        "reminder": "Reminders",
+        "agent_activity": "Agent activity"
+      },
+      "telegramHint": "To get notifications in Telegram, <link>link it under Integrations</link>.",
+      "channels": {
+        "in_app": "In Khizana",
+        "email": "Email",
+        "telegram": "Telegram",
+        "push": "Push"
+      },
+      "push": {
+        "title": "Push notifications",
+        "offDetail": "Get notifications on this device even when Khizana is closed.",
+        "onDetail": "On for this device.",
+        "turnOn": "Turn on",
+        "turningOn": "Turning on…",
+        "failed": "This browser could not turn on push notifications. Try again.",
+        "turnOff": "Turn off",
+        "blocked": "Notifications are blocked for Khizana in this browser's settings.",
+        "unsupported": "This browser cannot receive push notifications.",
+        "iosHint": "On iPhone, add Khizana to the Home Screen first (Share, then Add to Home Screen), then open it from there."
+      }
+    },
+    "appearance": {
+      "title": "Appearance",
+      "description": "How Khizana looks on this device.",
+      "theme": "Theme",
+      "themeDetail": "Light, dark, or match this device.",
+      "language": "Language",
+      "languageDetail": "Arabic reads right to left.",
+      "themes": {
+        "light": "Light",
+        "dark": "Dark",
+        "system": "Device"
+      },
+      "languages": {
+        "en": "English",
+        "ar": "العربية"
+      }
+    },
+    "reminders": {
+      "title": "Reminders",
+      "timeZone": "Times are in {zone}.",
+      "useDeviceZone": "Use this device's zone ({zone})",
+      "timeLabel": "Time for {reminder}",
+      "toggleLabel": "Remind me: {reminder}"
+    }
+  },
+  "members": {
+    "heading": "Members",
+    "invite": "Invite member",
+    "emptyTitle": "Only you so far",
+    "emptyDescription": "Invite people to share this workspace's apps.",
+    "you": "You",
+    "roleFor": "Role for {name}",
+    "role": {
+      "owner": "Owner",
+      "editor": "Editor",
+      "viewer": "Viewer"
+    },
+    "remove": "Remove",
+    "removeFor": "Remove {name}",
+    "removeTitle": "Remove {name}?",
+    "removeDescription": "They lose access to this workspace and its apps.",
+    "removing": "Removing",
+    "leave": "Leave workspace",
+    "leaveTitle": "Leave {name}?",
+    "leaveDescription": "You lose access to this workspace until someone invites you again.",
+    "leaving": "Leaving",
+    "personalNote": "This is your personal workspace. It is yours alone and cannot be shared or left.",
+    "invitationsHeading": "Pending invitations",
+    "expires": "Expires",
+    "inviteTitle": "Invite a member",
+    "inviteDescription": "We email them a link to join this workspace.",
+    "emailLabel": "Email",
+    "invalidEmail": "Enter a valid email address.",
+    "roleLabel": "Role",
+    "sendInvite": "Send invitation",
+    "sending": "Sending",
+    "invited": "Invitation sent to {email}.",
+    "description": "Who is in this workspace and what they can do."
+  },
+  "agents": {
+    "heading": "Connected agents",
+    "description": "Agents such as Claude Code reach this workspace over MCP with a key you create here.",
+    "connect": "Connect an agent",
+    "emptyTitle": "No agents connected",
+    "emptyDescription": "Create a key to let an agent use this workspace's apps.",
+    "serverUrl": "Server URL",
+    "copy": "Copy",
+    "copied": "Copied",
+    "scopes": "Access",
+    "scope": {
+      "read": "Read",
+      "write": "Write"
+    },
+    "allApps": "All apps",
+    "created": "Created",
+    "revoke": "Revoke",
+    "revokeFor": "Revoke {name}",
+    "revokeTitle": "Revoke {name}?",
+    "revokeDescription": "Any agent using this key stops working at once.",
+    "revoking": "Revoking",
+    "createTitle": "Connect an agent",
+    "createDescription": "The key is shown once. Store it in the agent's configuration.",
+    "nameLabel": "Name",
+    "nameHint": "For example, the machine or tool it runs on.",
+    "nameRequired": "Enter a name.",
+    "nameTooLong": "Use {max} characters or fewer.",
+    "scopeRequired": "Pick at least one kind of access.",
+    "appsLabel": "Apps",
+    "appsHint": "Leave all unticked to allow every app in this workspace.",
+    "create": "Create key",
+    "creating": "Creating",
+    "keyTitle": "Your new key",
+    "keyWarning": "Copy it now. It will not be shown again.",
+    "keyLabel": "Key",
+    "claudeCode": "Add to Claude Code",
+    "done": "Done",
+    "columns": {
+      "agent": "Agent",
+      "access": "Access",
+      "connected": "Connected",
+      "lastUsed": "Last used",
+      "actions": "Actions"
+    },
+    "neverUsed": "Never",
+    "access": {
+      "readWrite": "Read and write",
+      "readOnly": "Read only",
+      "writeOnly": "Write only"
+    },
+    "addToClaude": "Add to Claude"
+  },
+  "integrations": {
+    "title": "Integrations",
+    "description": "Where Khizana reaches you, and where you can reach it. Apps use these for reminders and commands.",
+    "notificationsHint": "Which app may use which channel is set under <link>Notifications</link>.",
+    "status": {
+      "linked": "Linked",
+      "notLinked": "Not linked"
+    },
+    "manage": "Manage",
+    "telegram": {
+      "name": "Telegram",
+      "notLinkedDetail": "Reminders and commands in a chat. Not linked yet.",
+      "linkedAs": "Linked as @{username}.",
+      "linkedChat": "Linked to a Telegram chat.",
+      "checking": "Checking the link.",
+      "statusError": "We could not check the link.",
+      "link": "Link Telegram",
+      "manage": "Manage Telegram"
+    },
+    "email": {
+      "name": "Email",
+      "detail": "Reminders sent to {email}."
+    },
+    "webPush": {
+      "name": "Web push",
+      "detail": "Alerts from your browser, even when Khizana is closed."
+    }
+  },
+  "telegramLink": {
+    "title": "Link Telegram",
+    "linkedTitle": "Telegram",
+    "unavailable": "Telegram is not set up on this server.",
+    "description": "Three steps. The code works once and expires in {minutes, plural, one {# minute} other {# minutes}}.",
+    "linkedDescription": "Khizana sends reminders to this chat, and the bot takes your commands.",
+    "linkedSince": "Since {date}",
+    "steps": {
+      "open": {
+        "title": "Open the Khizana bot in Telegram",
+        "detail": "Search for @{bot}, or use the button.",
+        "detailNoBot": "Search for the Khizana bot in Telegram."
+      },
+      "send": {
+        "title": "Send it your code",
+        "detail": "Send this message to the bot:",
+        "noCode": "Get a code first, then send it to the bot."
+      },
+      "wait": {
+        "title": "Wait for the confirmation",
+        "detail": "This page updates when the bot replies. You can close it and come back."
+      }
+    },
+    "command": "/link {code}",
+    "copyCommand": "Copy the message",
+    "copied": "Copied",
+    "getCode": "Get a code",
+    "gettingCode": "Getting a code",
+    "openTelegram": "Open Telegram",
+    "newTab": "(opens in a new tab)",
+    "newCode": "New code",
+    "expiresIn": "The code expires in {time}.",
+    "expired": "This code expired. Get a new one to keep going.",
+    "appsBeforeLink": "Once linked, apps may use Telegram for",
+    "appsLinked": "Apps that may use Telegram",
+    "appsEmpty": "No apps here send notifications yet.",
+    "appToggleLabel": "{app} on Telegram",
+    "unlink": "Unlink Telegram",
+    "unlinkTitle": "Unlink Telegram?",
+    "unlinkDescription": "Khizana stops sending you Telegram messages, and the bot stops taking your commands. You can link it again at any time.",
+    "unlinking": "Unlinking",
+    "status": {
+      "connecting": "Connecting: waiting for your message to @{bot}",
+      "connected": "Connected"
+    }
+  },
+  "unsubscribe": {
+    "metaTitle": "Unsubscribe",
+    "ready": {
+      "title": "{channel, select, email {Stop these emails?} telegram {Stop these Telegram messages?} other {Stop these messages?}}",
+      "description": "{channel, select, email {You will no longer get emails from this app in this workspace. Its notifications still show in Khizana.} telegram {You will no longer get Telegram messages from this app in this workspace. Its notifications still show in Khizana.} other {You will no longer get messages from this app outside Khizana in this workspace. Its notifications still show in Khizana.}}"
+    },
+    "done": {
+      "title": "You are unsubscribed",
+      "description": "{channel, select, email {We will not email you from this app in this workspace again. Its notifications still show in Khizana.} telegram {We will not send you Telegram messages from this app in this workspace again. Its notifications still show in Khizana.} other {We will not message you from this app outside Khizana in this workspace again. Its notifications still show in Khizana.}}"
+    },
+    "invalid": {
+      "title": "This link does not work",
+      "description": "It may have expired or been copied incompletely. Use the unsubscribe link in a newer email from Khizana."
+    },
+    "limited": {
+      "title": "Too many attempts",
+      "description": "Wait a minute, then try again."
+    },
+    "failed": {
+      "title": "We could not unsubscribe you",
+      "description": "Check your connection, then try again."
+    },
+    "confirm": "Unsubscribe",
+    "confirming": "Unsubscribing",
+    "retry": "Try again"
+  },
+  "practice": {
+    "nav": {
+      "label": "Client Call Practice sections",
+      "title": "Client Call Practice",
+      "today": "Today",
+      "path": "Path",
+      "playbook": "Playbook",
+      "progress": "Progress",
+      "settings": "Reminder and settings"
+    },
+    "today": {
+      "loading": "Loading today's session",
+      "title": "Today: {count, plural, one {# reply} other {# replies}}",
+      "streak": "{count, plural, one {day streak} other {day streak}}",
+      "chosen": "Chosen for you",
+      "overdue": "{count} overdue",
+      "weak": "{count} weak",
+      "fresh": "{count} new",
+      "chosenText": "Weakest and overdue replies first, then a few new ones. A reply you missed yesterday is back today.",
+      "ctaRound1": "Start round 1",
+      "ctaRound2": "Start round 2",
+      "ctaDone": "See today's results",
+      "twoRounds": "Two rounds",
+      "round1": "Reply shown while you type it",
+      "round2": "Same replies, hidden, from memory",
+      "reminder": "A daily reminder, which stops once today is complete.",
+      "strength": "Strength by move",
+      "strengthEmpty": "Practise a few replies and your strongest and weakest moves show up here.",
+      "nextPath": "Next on your path",
+      "pathDone": "Every call on the path is passed.",
+      "lesson": "Lesson {number} of {total}: {step}",
+      "continue": "Continue lesson",
+      "steps": {
+        "phrases": "phrases",
+        "move": "one move",
+        "reply": "whole reply",
+        "call": "whole call",
+        "checkpoint": "checkpoint"
+      },
+      "emptyTitle": "No calls yet",
+      "emptyText": "Load the 12 starter calls to begin.",
+      "loadStarter": "Load the 12 starter calls",
+      "loadFailed": "That did not work. Nothing was changed."
+    },
+    "path": {
+      "loading": "Loading the path",
+      "kicker": "Build-up lessons",
+      "title": "Path",
+      "callMeta": "{count, plural, one {# reply} other {# replies}} · {client}",
+      "status": {
+        "passed": "Passed",
+        "inProgress": "In progress",
+        "ready": "Ready",
+        "locked": "Locked"
+      },
+      "unlockRule": "Pass a call's checkpoint to unlock the next one.",
+      "stepTitle": "Step {number}: {step}",
+      "again": "Practise again",
+      "continue": "Continue",
+      "steps": {
+        "phrases": {
+          "name": "Phrases",
+          "text": "Type each key phrase of the call's {count, plural, one {# reply} other {# replies}}, shown and then from memory. {mark}% or more raises the step."
+        },
+        "move": {
+          "name": "One move",
+          "text": "Type one move at a time, such as Acknowledge or Recommend, shown and then from memory. {mark}% or more raises the step."
+        },
+        "reply": {
+          "name": "Whole reply",
+          "text": "Type each of the {count} replies with the text shown, then again with it hidden. {mark}% or more on a step raises its level. A weak result lowers it."
+        },
+        "call": {
+          "name": "Whole call",
+          "text": "Type all {count} replies from memory, in order, as one conversation. You may peek."
+        },
+        "checkpoint": {
+          "name": "Checkpoint",
+          "text": "All {count} replies from memory, no help."
+        }
+      },
+      "checkpoint": "Checkpoint: all {count} replies from memory, no help, {mark}% average to unlock {next}.",
+      "nothingNext": "the next call"
+    },
+    "lesson": {
+      "loading": "Loading the lesson",
+      "notFound": "That lesson was not found.",
+      "back": "Back to the path",
+      "headline": "Item {position} of {total} · {label}",
+      "passed": "Passed. The next call is unlocked.",
+      "notYet": "Not yet. {mark}% average to pass",
+      "levelUp": "Level up",
+      "again": "Below {mark}%. Run it again to level up.",
+      "nextStep": "Next step"
+    },
+    "rounds": {
+      "roundOf": "Round {round} of 2",
+      "recallOnly": "From memory",
+      "finishRound1": "Finish round 1",
+      "finish": "Finish",
+      "midKicker": "Round 1 complete",
+      "midTitle": "Now recall them",
+      "midText": "Same replies, same order. This time the reply is hidden, so type each one from memory. Peek only if you are stuck.",
+      "startRound2": "Start round 2",
+      "later": "Later"
+    },
+    "daily": {
+      "loading": "Loading today's replies",
+      "nothing": "There is nothing to practise today. Load some calls first.",
+      "doneAlready": "You finished today's session. Come back tomorrow for a new set.",
+      "back": "Back to Today",
+      "headline": "Reply {position} of {total} · {label}",
+      "doneKicker": "Daily session complete",
+      "doneTitle": "Recall round",
+      "streak": "{count, plural, one {day streak} other {day streak}}",
+      "msgStrong": "Strong recall. Most of these are close to word for word.",
+      "msgGood": "Good recall. The replies under 90% are worth one more look tomorrow.",
+      "msgHard": "Recall is the hard part. Tomorrow's set will bring these back.",
+      "round1Avg": "Round 1 averaged {score}%.",
+      "doneForToday": "Done for today"
+    },
+    "progress": {
+      "loading": "Loading progress",
+      "kicker": "Your practice",
+      "title": "Progress",
+      "labels": {
+        "streak": "Streak",
+        "sessions": "Sessions done",
+        "due": "Due now"
+      },
+      "strength": "Strength by move",
+      "strengthEmpty": "No attempts yet.",
+      "reset": "Reset my progress",
+      "confirmReset": "Yes, reset everything",
+      "cancel": "Cancel"
+    },
+    "playbook": {
+      "meta": "Reply playbook",
+      "title": "How good replies are built",
+      "lede": "Each reply is built from one to four moves. Every move traces to at least one published source, linked under it. Where a source was adapted to client calls, it says so.",
+      "frameworks": "Published frameworks and the moves they feed",
+      "movesByPhase": "The {count} moves, by phase",
+      "sayItLike": "Say it like",
+      "example": "Example",
+      "basedOn": "Based on:",
+      "practicedIn": "Practiced in {count, plural, one {# reply} other {# replies}} in this app.",
+      "languageTools": "Language tools",
+      "caveats": "What the research did and did not show",
+      "allSources": "All sources"
+    },
+    "session": {
+      "pause": "Pause and exit",
+      "mode": "Practice mode",
+      "copy": "Read and write",
+      "recall": "Recall",
+      "copyHint": "The reply is shown. Type it as you read it.",
+      "recallHint": "The reply is hidden. Type it from memory.",
+      "suggested": "Suggested reply",
+      "hedge": "hedge",
+      "hedgeTitle": "Softens a claim to match how sure you are",
+      "hideAgain": "Hide again",
+      "hiddenTitle": "Hidden",
+      "hidden": "Type it from memory. Peek only if you are stuck.",
+      "peek": "Peek",
+      "typeReply": "Type your reply",
+      "send": "Check my reply",
+      "shortcut": "Ctrl or Cmd + Enter to check",
+      "toneExact": "Exact match",
+      "toneLevelUp": "Level up: {mark}% or more",
+      "toneClose": "Close, below the {mark}% to level up",
+      "toneLow": "Not yet, below 60%",
+      "scoreNote": "Word match against the suggested reply. This is the score that moves mastery.",
+      "youTyped": "What you typed",
+      "legend": "Green matched. Amber is close. Red is missing.",
+      "structure": "Structure check",
+      "structureNote": "Compared with the suggested reply's moves.",
+      "status": {
+        "hit": "Hit",
+        "part": "Partly",
+        "miss": "Missed"
+      },
+      "allMoves": "Every move is in your reply.",
+      "workOn": "Work on",
+      "try": "Try:",
+      "modelCheck": "Ask a model to judge it",
+      "modelCheckOff": "The model check is not available right now.",
+      "nextReply": "Next reply",
+      "tryAgain": "Try this one again"
+    },
+    "notInstalled": {
+      "title": "Client Call Practice is not installed here",
+      "text": "Add it to this workspace, then show it in your navigation.",
+      "action": "Add Client Call Practice"
+    }
+  },
+  "gym": {
+    "nav": {
+      "label": "Gym sections",
+      "today": "Today",
+      "week": "Plan",
+      "library": "Library"
+    },
+    "notInstalled": {
+      "title": "Gym is not added yet",
+      "text": "Add Gym to this workspace to plan your training week and log your workouts.",
+      "action": "Add Gym"
+    },
+    "common": {
+      "add": "Add",
+      "saveFailed": "That could not be saved. Try again."
+    },
+    "sections": {
+      "warmup": "Warmup",
+      "main": "Main",
+      "cooldown": "Cooldown"
+    },
+    "weekdays": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday"
+    },
+    "weekdaysShort": {
+      "monday": "Mon",
+      "tuesday": "Tue",
+      "wednesday": "Wed",
+      "thursday": "Thu",
+      "friday": "Fri",
+      "saturday": "Sat",
+      "sunday": "Sun"
+    },
+    "weekdayLetters": {
+      "monday": "M",
+      "tuesday": "T",
+      "wednesday": "W",
+      "thursday": "T",
+      "friday": "F",
+      "saturday": "S",
+      "sunday": "S"
+    },
+    "measure": {
+      "reps": "{sets} x {reps}",
+      "time": "{sets} x {seconds} s",
+      "withWeight": "{base} at {weight, number} kg",
+      "setReps": "{reps} reps",
+      "setTime": "{seconds} s",
+      "setRepsWeight": "{reps} x {weight, number} kg",
+      "setTimeWeight": "{seconds} s at {weight, number} kg",
+      "repsField": "Reps",
+      "secondsField": "Seconds"
+    },
+    "firstRun": {
+      "title": "Nothing planned yet",
+      "text": "Gym starts empty. Create a plan, add its days and workouts, then fill them with your own exercises. Your agent can do the same over MCP.",
+      "createPlan": "Create a plan",
+      "addExercise": "Add an exercise"
+    },
+    "today": {
+      "loading": "Loading today's workout",
+      "editPlan": "Open the plan",
+      "noActive": {
+        "title": "No active plan",
+        "text": "Choose which plan you are following, and today's workout shows up here."
+      },
+      "rest": {
+        "title": "Rest day",
+        "text": "Nothing to train today. Your plan has today as a rest day."
+      },
+      "empty": {
+        "title": "Nothing planned for today",
+        "text": "Today has no exercises in your active plan yet."
+      },
+      "untitled": "Today's workout",
+      "progress": "{done} of {total} done",
+      "progressLabel": "Workout progress",
+      "sectionProgress": "{done} of {total}",
+      "markDone": "Mark done: {name}",
+      "markNotDone": "Done: {name}",
+      "logged": "{count, plural, =0 {No sets logged} one {# set logged} other {# sets logged}}",
+      "finish": "Finish workout",
+      "finished": "Workout finished. Well done.",
+      "finishFailed": "The workout could not be finished. Try again."
+    },
+    "logger": {
+      "setOf": "Set {number} of {total}",
+      "set": "Set {number}",
+      "removeSet": "Remove set {number}",
+      "removeFailed": "The set could not be removed. Try again.",
+      "weight": "Weight (kg)",
+      "log": "Log set",
+      "close": "Close set logging",
+      "invalid": "Enter a whole number above zero, and a weight from 0 to 2000 kg or nothing.",
+      "failed": "The set could not be logged. Try again."
+    },
+    "week": {
+      "loading": "Loading your week",
+      "activePlan": "Active plan",
+      "edit": "Edit",
+      "stripLabel": "This week",
+      "trainingDay": "{day}, training day",
+      "rest": "Rest",
+      "notPlanned": "Not planned",
+      "untitled": "Training",
+      "exerciseCount": "{count, plural, one {# exercise} other {# exercises}}",
+      "emptyTitle": "No plan yet",
+      "emptyText": "Create a plan, then give each day of the week its workout or mark it as rest.",
+      "create": "Create a plan",
+      "noActiveTitle": "No active plan",
+      "noActiveText": "You have plans, but none is active. Open the planner and set one as active.",
+      "choose": "Open the planner"
+    },
+    "library": {
+      "title": "Library",
+      "newExercise": "New exercise",
+      "kindLabel": "Show",
+      "kinds": {
+        "exercises": "Exercises",
+        "machines": "Machines",
+        "muscle-groups": "Muscle groups"
+      },
+      "loading": "Loading the library",
+      "search": "Search",
+      "searchPlaceholder": "Name or muscle group",
+      "filterLabel": "Filter by muscle group",
+      "all": "All",
+      "archived": "Archived",
+      "archivedTag": "Archived",
+      "emptyTitle": "No exercises yet",
+      "emptyText": "Add your first exercise. Muscle groups and machines are created as you go.",
+      "noMatchTitle": "No exercises match",
+      "noMatchText": "Try other words or another muscle group.",
+      "machines": {
+        "loading": "Loading machines",
+        "create": "New machine",
+        "placeholder": "Name a machine",
+        "emptyTitle": "No machines yet",
+        "emptyText": "Add the machines you train on, or create them while adding an exercise."
+      },
+      "muscle-groups": {
+        "loading": "Loading muscle groups",
+        "create": "New muscle group",
+        "placeholder": "Name a muscle group",
+        "emptyTitle": "No muscle groups yet",
+        "emptyText": "Add the muscle groups you want to sort exercises by."
+      }
+    },
+    "exercise": {
+      "loading": "Loading the exercise",
+      "title": "Exercise",
+      "description": "How to do this exercise, its links and your last sessions.",
+      "library": "Library",
+      "libraryIn": "Library / {group}",
+      "archivedNote": "Archived: hidden from lists and pickers, history kept.",
+      "howTo": "How to do it",
+      "noHowTo": "No notes yet.",
+      "resources": "Resources",
+      "noResources": "No links yet.",
+      "removeResource": "Remove link: {title}",
+      "lastSessions": "Last sessions",
+      "noHistory": "Not logged yet.",
+      "historyFailed": "History could not be loaded.",
+      "edit": "Edit",
+      "archive": "Archive",
+      "unarchive": "Bring back",
+      "delete": "Delete",
+      "hasHistory": "This exercise has logged sets, so it can be archived but not deleted.",
+      "deleteRefused": "It cannot be deleted while it has history or is in a plan. Archive it instead.",
+      "deleteFailed": "The exercise could not be deleted. Try again.",
+      "archiveFailed": "That could not be changed. Try again."
+    },
+    "resource": {
+      "title": "Link title",
+      "titlePlaceholder": "Title",
+      "url": "Link",
+      "urlPlaceholder": "Video or article link",
+      "add": "Add link",
+      "invalid": "Give the link a title and a web address starting with http or https.",
+      "failed": "The link could not be added. Try again."
+    },
+    "form": {
+      "newTitle": "New exercise",
+      "editTitle": "Edit exercise",
+      "loading": "Loading the exercise",
+      "name": "Name",
+      "namePlaceholder": "Name it yourself",
+      "unit": "Measured in",
+      "units": {
+        "reps": "Reps and weight",
+        "time": "Time"
+      },
+      "groups": "Muscle groups",
+      "newGroup": "New muscle group",
+      "newGroupPlaceholder": "Create a muscle group",
+      "groupsHint": "Groups you create here are reused by every exercise.",
+      "machines": "Machines",
+      "newMachine": "New machine",
+      "newMachinePlaceholder": "Create a machine",
+      "equipment": "Equipment",
+      "optional": "Optional",
+      "howTo": "How to do it",
+      "howToPlaceholder": "Steps, cues, mistakes to avoid",
+      "save": "Save exercise",
+      "saveFailed": "The exercise could not be saved. Check the name and try again."
+    },
+    "planner": {
+      "loading": "Loading the plan",
+      "emptyTitle": "Create your first plan",
+      "emptyText": "A plan is one repeating week. Name it, then give each day its warmup, main work and cooldown.",
+      "newPlanLabel": "Plan name",
+      "newPlanPlaceholder": "Name a new plan",
+      "eyebrow": "Plan",
+      "isActive": "Active plan",
+      "setActive": "Set as active plan",
+      "active": "Active",
+      "daysLabel": "Plan days",
+      "plans": "Plans",
+      "plansLabel": "Your plans",
+      "newPlan": "New plan",
+      "dayLabel": "Day name",
+      "dayLabelPlaceholder": "For example Push",
+      "markRest": "Mark as rest day",
+      "makeTraining": "Make it a training day",
+      "addDay": "Add this day",
+      "saveDay": "Save day",
+      "dayMissing": "This day is not in the plan yet. Name it and add it, or mark it as a rest day.",
+      "restDay": "A rest day: nothing to train.",
+      "count": "{count, plural, one {# exercise} other {# exercises}}",
+      "addTo": "Add to {section}",
+      "sectionEmpty": "Nothing here yet. Add exercises from the library.",
+      "sets": "Sets",
+      "kg": "Kg",
+      "remove": "Remove {name}",
+      "invalidTarget": "Sets and the amount are whole numbers above zero; kg is a number or empty.",
+      "saveFailed": "The change could not be saved. Try again."
+    },
+    "picker": {
+      "title": "Exercise library",
+      "addTo": "Adding to {section}. Choose another section with its Add button.",
+      "needDay": "Add this day, as a training day, before adding exercises.",
+      "empty": "No exercises yet. Type a name in search to create one.",
+      "add": "Add {name}",
+      "addShort": "Add",
+      "createTitle": "New exercise: {name}",
+      "createAndAdd": "Create and add to {section}",
+      "noMatch": "No exercises match. Type a new name to create one."
+    }
+  },
+  "work": {
+    "nav": {
+      "label": "Work sections",
+      "tasks": "Tasks",
+      "projects": "Projects",
+      "views": "Views"
+    },
+    "notInstalled": {
+      "title": "Work is not added yet",
+      "text": "Add Work to this workspace to track tasks across your projects.",
+      "action": "Add Work"
+    },
+    "firstRun": {
+      "title": "No projects yet",
+      "text": "Create a project, then capture tasks into it. It starts with a status for each stage, which you can rename, remap or remove.",
+      "createProject": "Create project"
+    },
+    "common": {
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "category": {
+      "backlog": "Backlog",
+      "todo": "To do",
+      "active": "In progress",
+      "done": "Done",
+      "canceled": "Canceled"
+    },
+    "priority": {
+      "none": "No priority",
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "kind": {
+      "list": "List",
+      "board": "Board",
+      "calendar": "Calendar"
+    },
+    "groupBy": {
+      "status": "Status",
+      "category": "Category",
+      "priority": "Priority",
+      "assignee": "Assignee",
+      "label": "Label",
+      "milestone": "Milestone",
+      "project": "Project"
+    },
+    "group": {
+      "none": "None",
+      "unknownMember": "Former member"
+    },
+    "fields": {
+      "status": "Status",
+      "priority": "Priority",
+      "due": "Due",
+      "assignee": "Assignee",
+      "milestone": "Milestone",
+      "noMilestone": "No milestone",
+      "project": "Project",
+      "you": "You",
+      "unassigned": "Unassigned"
+    },
+    "tasks": {
+      "loading": "Loading tasks",
+      "allTasks": "All tasks",
+      "allProjects": "All projects",
+      "project": "Project",
+      "layout": "Show as",
+      "filters": "Filters",
+      "saveView": "Save view",
+      "find": "Find a task",
+      "newTask": "New task",
+      "emptyTitle": "No tasks here",
+      "emptyText": "Capture one above, or change the filters.",
+      "noStatuses": "{key} has no statuses yet, so it cannot take tasks.",
+      "addStatuses": "Add statuses"
+    },
+    "capture": {
+      "label": "Capture a task",
+      "placeholder": "Capture a task to the inbox",
+      "submit": "Capture",
+      "captured": "{key} added to {status}."
+    },
+    "list": {
+      "shown": "{shown} of {total}",
+      "more": "Show more",
+      "capped": "Showing {shown} of {total}. Narrow the filter to see the rest."
+    },
+    "board": {
+      "moveTask": "Move {key}",
+      "moveTo": "Move to"
+    },
+    "calendar": {
+      "previous": "Previous month",
+      "next": "Next month",
+      "empty": "Nothing is due this month.",
+      "undated": "{count, plural, one {# task has} other {# tasks have}} no due date."
+    },
+    "filters": {
+      "title": "Filters",
+      "text": "Words in the title",
+      "category": "Category",
+      "priority": "Priority",
+      "assignee": "Assignee",
+      "me": "Me",
+      "label": "Labels",
+      "milestone": "Milestones",
+      "pickProject": "Pick a project to filter by its labels and milestones.",
+      "sortBy": "Sort by",
+      "sort": {
+        "key": "Key",
+        "title": "Title",
+        "priority": "Priority",
+        "due": "Due date",
+        "created": "Created",
+        "updated": "Updated"
+      },
+      "direction": {
+        "label": "Order",
+        "asc": "Ascending",
+        "desc": "Descending"
+      },
+      "clear": "Clear",
+      "done": "Show tasks"
+    },
+    "find": {
+      "title": "Find a task",
+      "placeholder": "Key or words in the title",
+      "noHits": "No task matches."
+    },
+    "picker": {
+      "noHits": "No task matches."
+    },
+    "newTask": {
+      "title": "New task",
+      "project": "Project",
+      "noProject": "Add a status to a project before adding tasks to it.",
+      "taskTitle": "Title",
+      "inbox": "Inbox status",
+      "create": "Create task"
+    },
+    "task": {
+      "loading": "Loading the task",
+      "title": "Title",
+      "titleFor": "Task {key}",
+      "back": "All tasks",
+      "openPage": "Open as page",
+      "delete": "Delete task",
+      "deleteTitle": "Delete {key}?",
+      "deleteText": "Its subtasks stay without a parent and its links are removed. This cannot be undone."
+    },
+    "spaces": {
+      "title": "Spaces",
+      "none": "No spaces yet.",
+      "needsAccess": "Work needs your permission to create pages for this project.",
+      "needsOwner": "Ask a workspace owner to allow Work to create pages.",
+      "allow": "Allow pages",
+      "new": "New space",
+      "add": "Add",
+      "remove": "Remove",
+      "removeTitle": "Remove the space {name}?",
+      "removeText": "Its pages move to the trash. Restoring its root page brings it back."
+    },
+    "labels": {
+      "title": "Labels",
+      "none": "No labels yet.",
+      "new": "New label",
+      "add": "Add",
+      "rename": "Rename",
+      "renameField": "New name for {name}",
+      "delete": "Delete",
+      "deleteTitle": "Delete the label {name}?",
+      "deleteText": "It comes off every task that has it."
+    },
+    "body": {
+      "title": "Description",
+      "untitled": "Untitled page",
+      "detach": "Detach",
+      "create": "Write description",
+      "space": "Space for the page",
+      "noSpace": "A description is a page, and this workspace has no space for pages yet.",
+      "openPages": "Open Pages"
+    },
+    "relations": {
+      "parent": "Parent",
+      "pickParent": "Find a parent task",
+      "clearParent": "Remove the parent",
+      "subtasks": "Subtasks",
+      "newSubtask": "New subtask",
+      "add": "Add",
+      "links": "Links",
+      "kindLabel": "Link kind",
+      "kind": {
+        "blocked-by": "Blocked by",
+        "relates": "Relates to"
+      },
+      "group": {
+        "blockedBy": "Blocked by",
+        "blocks": "Blocks",
+        "relates": "Relates to"
+      },
+      "pickLink": "Find a task to link",
+      "unlink": "Remove the link to {key}"
+    },
+    "history": {
+      "title": "History",
+      "someone": "Someone"
+    },
+    "projects": {
+      "loading": "Loading projects",
+      "title": "Projects",
+      "new": "New project",
+      "noArea": "No area",
+      "emptyArea": "No projects in this area.",
+      "open": "{count} open"
+    },
+    "areas": {
+      "name": "Area name",
+      "new": "New area",
+      "add": "Add area",
+      "menu": "Actions for {name}",
+      "rename": "Rename",
+      "delete": "Delete area",
+      "deleteTitle": "Delete the area {name}?",
+      "deleteText": "Its projects stay, without an area."
+    },
+    "projectForm": {
+      "newTitle": "New project",
+      "editTitle": "Edit project",
+      "key": "Key",
+      "keyPlaceholder": "PRS",
+      "aboutKey": "About the key",
+      "keyHint": "2 to 10 capital letters or digits, starting with a letter. Tasks are numbered from it, as PRS-1, and it never changes.",
+      "name": "Name",
+      "spaces": "Spaces (one per line)",
+      "spacesPlaceholder": "Tech\nSales",
+      "tasks": "Starter tasks (one per line)",
+      "tasksPlaceholder": "Plan the launch",
+      "area": "Area",
+      "noArea": "No area",
+      "create": "Create project",
+      "save": "Save"
+    },
+    "statuses": {
+      "title": "Statuses",
+      "about": "About statuses",
+      "hint": "Name each status freely and map it to a category. Captured tasks land in the first backlog status, else the first to do status.",
+      "name": "Status name",
+      "category": "Category",
+      "categoryOf": "Category of {name}",
+      "add": "Add",
+      "remove": "Remove {name}",
+      "menu": "Actions for {name}",
+      "rename": "Rename",
+      "up": "Move up",
+      "down": "Move down",
+      "delete": "Delete",
+      "deleteTitle": "Delete the status {name}?",
+      "deleteText": "Only a status no task uses can go; move its tasks first."
+    },
+    "project": {
+      "loading": "Loading the project",
+      "notFound": "This project does not exist in this workspace.",
+      "edit": "Edit",
+      "tasks": "Tasks",
+      "board": "Board",
+      "delete": "Delete",
+      "deleteTitle": "Delete {name}?",
+      "deleteText": "Every task and milestone in it is deleted ({count} open tasks). This cannot be undone."
+    },
+    "milestones": {
+      "title": "Milestones",
+      "loading": "Loading the milestone",
+      "notFound": "This milestone does not exist in this workspace.",
+      "none": "No milestones yet.",
+      "name": "Milestone name",
+      "due": "Due date",
+      "add": "Add",
+      "edit": "Edit",
+      "completed": "Completed",
+      "progress": "{done} of {total} done",
+      "noTasks": "No tasks in this milestone yet.",
+      "delete": "Delete",
+      "deleteTitle": "Delete {name}?",
+      "deleteText": "Its tasks stay, without a milestone."
+    },
+    "views": {
+      "loading": "Loading",
+      "title": "Saved views",
+      "savedView": "Saved view",
+      "new": "New view",
+      "emptyTitle": "No saved views yet",
+      "emptyText": "Filter your tasks, then save the filter as a list, board or calendar.",
+      "editNamed": "Edit {name}",
+      "menu": "View actions",
+      "edit": "Edit view",
+      "delete": "Delete view",
+      "deleteTitle": "Delete the view {name}?",
+      "deleteText": "Only the saved view goes; its tasks are not touched."
+    },
+    "viewForm": {
+      "newTitle": "Save view",
+      "editTitle": "Edit view",
+      "name": "View name",
+      "kind": "Show as",
+      "groupBy": "Group by",
+      "noGrouping": "No grouping",
+      "project": "Project",
+      "save": "Save view"
+    },
+    "transfer": {
+      "menu": "More actions",
+      "export": "Export as a file",
+      "import": "Import a file",
+      "invalid": "That file is not a Work export.",
+      "imported": "Imported: {created} created, {updated} updated, {unchanged} unchanged."
+    }
+  },
+  "dataTransfer": {
+    "export": "Export",
+    "import": "Import",
+    "importLabel": "Import {label} from a file",
+    "exportFailed": "That could not be exported. Try again.",
+    "invalid": "That file is not a Khizana data file.",
+    "imported": "Imported: {created} created, {updated} updated, {unchanged} unchanged."
+  },
+  "mailbox": {
+    "notInstalled": {
+      "title": "Mailbox is not added yet",
+      "text": "Add Mailbox to this workspace to give your agents their own email addresses.",
+      "action": "Add Mailbox"
+    },
+    "nav": {
+      "label": "Mailbox sections",
+      "agents": "Agents",
+      "inbox": "Inbox",
+      "sent": "Sent",
+      "settings": "Settings"
+    },
+    "agents": {
+      "title": "Agents",
+      "loading": "Loading agents",
+      "emptyTitle": "No agent has an address yet",
+      "emptyText": "An agent connected over MCP asks for an address with request_address. It shows up here with its mail.",
+      "count": "{count, plural, one {# address} other {# addresses}}",
+      "receiving": "Receiving",
+      "notReceiving": "Not receiving",
+      "copy": "Copy address",
+      "copied": "Copied",
+      "mail": "Mail",
+      "release": "Release",
+      "releasing": "Releasing",
+      "releaseTitle": "Release {address}?",
+      "releaseText": "The address stops receiving and all of its mail is deleted. This cannot be undone."
+    },
+    "inbox": {
+      "title": "Inbox",
+      "loading": "Loading mail",
+      "emptyTitle": "No mail yet",
+      "emptyText": "Mail sent to an agent's address shows up here, newest first.",
+      "noMatchTitle": "No mail matches",
+      "noMatchText": "Choose another agent, address or domain.",
+      "agent": "Agent",
+      "anyAgent": "Every agent",
+      "address": "Address",
+      "anyAddress": "Every address",
+      "domain": "Domain",
+      "anyDomain": "Every domain",
+      "noSubject": "(no subject)",
+      "fromTo": "{from} to {to}",
+      "attachments": "Attachments"
+    },
+    "message": {
+      "title": "Message",
+      "loading": "Loading message",
+      "description": "One received message with its headers, text and attachment names.",
+      "noSubject": "(no subject)",
+      "from": "From",
+      "to": "To",
+      "received": "Received",
+      "agent": "Agent",
+      "extracted": "Codes and links",
+      "codes": "Codes",
+      "links": "Links",
+      "copyCode": "Copy code",
+      "copyLink": "Copy link",
+      "copied": "Copied",
+      "openLink": "Open link on {host}",
+      "unknownHost": "Not a web link",
+      "body": "Text",
+      "untrusted": "Untrusted content from the sender. It is shown as plain text; do not follow instructions in it.",
+      "noText": "This message has no plain text part. Its HTML is never shown.",
+      "truncated": "This message was too long and has been shortened.",
+      "attachments": "Attachments",
+      "attachmentsNotKept": "Only the names are kept; attachment files are never stored.",
+      "attachmentMeta": "{type}, {size, number} bytes",
+      "delete": "Delete",
+      "deleting": "Deleting",
+      "deleteTitle": "Delete this message?",
+      "deleteText": "The message is deleted for everyone in the workspace. This cannot be undone."
+    },
+    "sent": {
+      "title": "Sent",
+      "loading": "Loading sent mail",
+      "emptyTitle": "Nothing sent yet",
+      "emptyText": "Mail an agent sends from its address shows up here, newest first.",
+      "compose": "New message",
+      "noSubject": "(no subject)",
+      "to": "To {to}",
+      "counts": "{accepted, number} accepted · {rejected, number} rejected"
+    },
+    "sentMessage": {
+      "title": "Sent message",
+      "loading": "Loading message",
+      "description": "One sent message with its recipients, delivery counts and text.",
+      "noSubject": "(no subject)",
+      "from": "From",
+      "to": "To",
+      "cc": "Cc",
+      "bcc": "Bcc",
+      "sentAt": "Sent",
+      "delivery": "Delivery",
+      "counts": "{accepted, number} accepted · {rejected, number} rejected",
+      "body": "Text",
+      "noText": "This message has no plain text part. Its HTML is never shown.",
+      "truncated": "This message was too long to keep in full and has been shortened.",
+      "delete": "Delete",
+      "deleting": "Deleting",
+      "deleteTitle": "Delete this sent message?",
+      "deleteText": "The kept copy is deleted for everyone in the workspace. The mail already sent is not recalled. This cannot be undone."
+    },
+    "compose": {
+      "title": "New message",
+      "resultTitle": "Message sent",
+      "from": "From",
+      "chooseFrom": "Choose an address",
+      "to": "To",
+      "cc": "Cc",
+      "bcc": "Bcc",
+      "addRecipient": "Add {field} recipient",
+      "removeRecipient": "Remove recipient",
+      "recipientPlaceholder": "name@example.com",
+      "invalidEmail": "Enter an email address such as name@example.com.",
+      "subject": "Subject",
+      "text": "Text",
+      "send": "Send",
+      "sending": "Sending",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "notKept": "The mail went out, but the mailbox was too full to keep a copy.",
+      "view": "View in Sent",
+      "done": "Done",
+      "noSenderTitle": "You have no address to send from",
+      "noSenderText": "Mail is sent only from an address its own connection requested, so you cannot send as an agent. Agents send over MCP with send_message.",
+      "failure": {
+        "rateLimited": "The sending limit is reached. Try again later.",
+        "rateLimitedFor": "The sending limit is reached. Try again in {minutes, plural, one {# minute} other {# minutes}}.",
+        "senderNotAllowed": "This address cannot send. Its domain may not be ready for sending, or the address is not yours.",
+        "noneAccepted": "The mail service accepted none of the recipients. Check the addresses and try again."
+      }
+    },
+    "settings": {
+      "title": "Settings",
+      "domains": "Domains",
+      "addDomain": "Add domain",
+      "limits": "Retention and limits",
+      "ownerOnly": "Only a workspace owner can see and change these.",
+      "transfer": "Export and import"
+    },
+    "domains": {
+      "loading": "Loading domains",
+      "empty": "No domain yet. A workspace owner adds one.",
+      "emptyOwner": "No domain yet. Add one so agents can get addresses.",
+      "default": "Default",
+      "verified": "Verified",
+      "inboundReady": "Receiving ready",
+      "inboundNotReady": "Receiving not ready",
+      "sendingReady": "Sending ready",
+      "sendingNotReady": "Sending not ready",
+      "makeDefault": "Make default",
+      "remove": "Remove",
+      "removing": "Removing",
+      "removeTitle": "Remove {name}?",
+      "removeText": "A domain that still has addresses cannot be removed; release them first.",
+      "pending": "Pending",
+      "checkedAt": "checked {time}",
+      "neverChecked": "not checked yet",
+      "check": "Check",
+      "checking": "Checking"
+    },
+    "records": {
+      "title": "Records this domain must resolve",
+      "notWritten": "Add these records at your DNS provider, then use Check.",
+      "receiving": "Receiving",
+      "sending": "Sending",
+      "startsWith": "{value}... (the key Cloudflare issues for the domain)",
+      "copyName": "Copy name",
+      "copyValue": "Copy value",
+      "copied": "Copied"
+    },
+    "addDomain": {
+      "title": "Add a domain",
+      "name": "Domain name",
+      "placeholder": "mail.example.com",
+      "invalid": "Enter a domain name such as mail.example.com.",
+      "makeDefault": "Use it for new addresses",
+      "add": "Add domain"
+    },
+    "limits": {
+      "retentionDays": "Keep mail for (days)",
+      "addressCapPerAgent": "Addresses per agent",
+      "sendQuotaPerHour": "Messages sent per agent per hour",
+      "invalid": "Each value must be a whole number within its range.",
+      "save": "Save"
+    }
+  },
+  "appSheet": {
+    "openSheet": "Open",
+    "openNewTab": "Open in new tab",
+    "openNewWindow": "Open in new window",
+    "expand": "Expand to full page",
+    "collapse": "Collapse to side sheet",
+    "close": "Close",
+    "more": "More ways to open",
+    "description": "{name} running in a side panel.",
+    "openPage": "Open as full page"
+  }
+}

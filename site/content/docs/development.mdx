@@ -1,0 +1,67 @@
+---
+title: Development
+description: Work on Khizana itself, or on this site.
+---
+
+## Run a clone
+
+You need [Bun](https://bun.sh) 1.4.2, Node.js 24 and Docker.
+
+```bash
+git clone https://github.com/anbturki/khizana && cd khizana
+bun install
+bun run dev:setup
+bun run dev
+```
+
+`dev:setup` writes `.env` with new keys, starts Postgres and [Mailpit](https://mailpit.axllent.org) in Docker,
+and prepares the database. An existing `.env` is left alone. In development anyone can create an account, and
+all mail stays in Mailpit.
+
+| Address | What runs there |
+| --- | --- |
+| `http://localhost:3960` | The web app |
+| `http://localhost:3961` | The API |
+| `localhost:3962` | Postgres |
+| `http://localhost:3967` | Mailpit, where sign-in codes arrive |
+
+## Check your changes
+
+Run these from the root of the repository:
+
+| Command | What it does |
+| --- | --- |
+| `bun run lint` | Checks style and formatting |
+| `bun run typecheck` | Checks types |
+| `bun run test` | Runs the tests on the development database |
+| `bun run build` | Builds everything |
+| `bun run test:e2e` | Packs the installer, installs it in an empty folder and uses the app in Chrome |
+
+`test:e2e` builds the images, so it takes minutes. Run it when you change the installer or the images.
+
+## Settings
+
+Every setting is in `packages/settings/src/catalog.ts`, with its default and its check. After a change there,
+run `bun run settings:generate`, then `bun run settings-page` in `site`.
+
+## Database changes
+
+Edit the schema in `packages/db/src/schemas`, then generate a migration:
+
+```bash
+bun run --filter @khizana/db db:generate
+```
+
+Do not edit files in `packages/db/drizzle` by hand.
+
+## This site
+
+The site is a separate project in `site`, with its own lockfile.
+
+```bash
+cd site
+bun install
+bun run dev
+```
+
+It opens on `http://127.0.0.1:3965`. `bun run build` writes the static site to `site/out`.

@@ -1,0 +1,94 @@
+---
+title: Connect an agent
+description: Give an AI agent a key over MCP and choose what it opens.
+---
+
+Khizana is an MCP server as well as a web app. An agent that supports MCP over HTTP can connect to it and
+use your apps as tools.
+
+## Create a key
+
+In the web app, open **Settings**, then **Connected agents**, and choose **Connect an agent**.
+
+| Choice | What it decides |
+| --- | --- |
+| Name | What you see in the activity log. Use the machine or tool it runs on |
+| Access | Read, write or both |
+| Apps | Which mini-apps it reaches. Leave all unticked to allow every app |
+
+The key is shown once. It stops working after 90 days.
+
+## Add it to your agent
+
+The server address is on the same screen. It ends in `/mcp`. The agent sends the key as a bearer token:
+
+```http
+Authorization: Bearer <your key>
+```
+
+For Claude Code, the screen gives you a ready command. It has this form:
+
+```bash
+claude mcp add --transport http khizana https://home.example.com/mcp \
+  --header "Authorization: Bearer <your key>"
+```
+
+<ScreenPicture file="agents" alt="Settings with two connected agents, one read only and one with write access." />
+
+Then ask the agent who it is in Khizana. It calls `platform_whoami` and answers with your name, the
+workspace, its access and the apps it reaches.
+
+## What a key can do
+
+Several things limit an agent, and all of them apply together.
+
+| Limit | Effect |
+| --- | --- |
+| Your role | An agent acts as you. If you are a viewer, it cannot write |
+| Access of the key | Without write access, tools that change something are not offered |
+| Apps on the key | Tools of other mini-apps are not offered |
+| State of the app | Tools of a disabled or removed app disappear for everyone |
+| Permissions of the app | An app without a permission cannot use it for an agent either |
+
+A tool that is not offered is not in the agent's list. If the agent calls it anyway, the call fails and is
+recorded.
+
+<Callout title="Platform tools are on every key">
+  Pages, search, notifications, reminders and other parts of the home are not mini-apps, so the app list
+  does not limit them. Leave out write access if an agent should only read.
+</Callout>
+
+## Tool names
+
+A tool of an app is the app's prefix and the action: `gym_log_set`, `work_create_tasks`. Tools of the home
+start with `platform_`.
+
+| App | Prefix |
+| --- | --- |
+| The home, with Pages | `platform_` |
+| Work | `work_` |
+| Gym | `gym_` |
+| Mailbox | `mailbox_` |
+| Client call practice | `callpractice_` |
+
+Actions that delete something for good need `confirm: true` in their input.
+
+## See what it did
+
+**Activity** lists what people and agents did, newest first. You can filter by agent, app and result. Each
+MCP call is there, also the ones that failed. The product name an agent reports, such as Claude Code, is
+shown but not verified.
+
+## Take the key away
+
+Revoke the key under **Connected agents**. It stops working at once.
+
+## Limits
+
+| Limit | Value |
+| --- | --- |
+| Life of a key | 90 days |
+| Keys per member | 25 |
+| Requests per minute | 120 |
+| Size of a request | 1 MB |
+| File sent or read over MCP | 512 KB |

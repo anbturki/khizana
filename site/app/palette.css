@@ -1,0 +1,65 @@
+:root {
+  --wall: #d6e0b8;
+  --floor: #c3cf9d;
+  --wall-ink: #2a0d17;
+  --wall-quiet: #54393f;
+  --shelf: #96294a;
+  --lacquer: #7a1c38;
+  --lacquer-lit: #96294a;
+  --lacquer-deep: #5a1128;
+  --lacquer-line: #5a1128;
+  --pale: #f6f8e8;
+  --pale-quiet: #ecd3d3;
+  --brass: #e9b949;
+  --brass-deep: #a87415;
+
+  --in-pages: #f7e7a9;
+  --in-work: #c3dcea;
+  --in-gym: #f7c69f;
+  --in-mailbox: #f3c9d5;
+  --in-practice: #bfe0c4;
+  --in-key: #f1f3dc;
+  --in-ink: #2a0d17;
+  --in-quiet: #573a42;
+  --in-shade: rgb(42 13 23 / 0.16);
+  --in-sheet: rgb(255 255 255 / 0.62);
+  --in-solid: #2a0d17;
+  --in-solid-ink: #ffffff;
+  --failed: #8f1226;
+  --field-focus: #7a1c38;
+
+  --light-picture: block;
+  --dark-picture: none;
+}
+
+.dark {
+  --wall: #15180f;
+  --floor: #1e2316;
+  --wall-ink: #eef1dc;
+  --wall-quiet: #b9bfa2;
+  --shelf: #7d1f3b;
+  --lacquer: #64152c;
+  --lacquer-lit: #7d1f3b;
+  --lacquer-deep: #3c0a1a;
+  --lacquer-line: #3c0a1a;
+  --pale: #f6f8e8;
+  --pale-quiet: #e3c4c6;
+
+  --in-pages: #473c13;
+  --in-work: #17394c;
+  --in-gym: #57300f;
+  --in-mailbox: #55203a;
+  --in-practice: #17442b;
+  --in-key: #2b2f1d;
+  --in-ink: #f6f4e6;
+  --in-quiet: #d6d2c0;
+  --in-shade: rgb(0 0 0 / 0.34);
+  --in-sheet: rgb(255 255 255 / 0.09);
+  --in-solid: #f6f4e6;
+  --in-solid-ink: #1c1210;
+  --failed: #ffb4a6;
+  --field-focus: #e9b949;
+
+  --light-picture: none;
+  --dark-picture: block;
+}

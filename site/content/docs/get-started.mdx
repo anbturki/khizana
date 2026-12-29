@@ -1,0 +1,102 @@
+---
+title: Get started
+description: Install Khizana with one command and open it for the first time.
+---
+
+## What you need
+
+| | Version |
+| --- | --- |
+| [Docker](https://docs.docker.com/get-started/get-docker/) with Compose | Compose 2.30 or newer |
+| [Node.js](https://nodejs.org) | 20.12 or newer |
+
+You need no account with any service. Docker must be running. The images are about 900 MB together with
+Postgres, and the three containers use about 300 MB of memory when idle.
+
+It was tested on macOS with Apple silicon, and on Linux in containers for Arm and Intel. Windows has not been
+tested.
+
+## Install
+
+```bash
+npx khizana setup
+```
+
+Setup downloads Khizana, asks its questions, starts it on `http://localhost:3960` and prints a link that signs
+you in. It saves nothing until you confirm at the end, so you can leave with Ctrl+C at any question.
+
+## The questions
+
+| Question | What to know |
+| --- | --- |
+| Your email address | You are the owner of this Khizana. This address can always create its account |
+| Where will you open Khizana? | On this computer only, or on your own address with an [HTTPS proxy](/docs/self-host#proxy) in front |
+| Which mini-apps do you want? | Work, Gym and Client call practice. You can change this later. Pages is always there. [Mailbox](/docs/apps/mailbox) is not offered |
+| Who may create an account? | Only you, people and domains you list, or anyone who can open the page. People you invite can always join |
+| How should Khizana send email? | Not now, or through your mail server (SMTP). Without email you sign in with a link from the terminal |
+| Where should uploaded files be kept? | On this computer, or in an S3-compatible bucket that already exists |
+| Anything else to turn on? | Google sign-in, browser notifications, Telegram and the Claude check. Leave all of them off if unsure |
+
+Telegram is offered only with an `https` address, because Telegram sends messages to no other kind.
+
+When you give a credential, setup tries it on the real service before going on. If it is refused, you can enter
+it again.
+
+## Sign in for the first time
+
+Open the link that setup printed. It works once and for five minutes. For a new one:
+
+```bash
+npx khizana sign-in-link
+```
+
+You are now in your personal workspace. Choose **Add app** to install a mini-app, or open **Pages** to write.
+
+<ScreenPicture file="home" alt="The home screen with three installed apps and a list of open tasks." />
+
+## Next
+
+| To | Read |
+| --- | --- |
+| Let your agent use it | [Connect an agent](/docs/connect-an-agent) |
+| Open it from your phone or another computer | [Proxy](/docs/self-host#proxy) |
+| Keep copies of your data | [Backup](/docs/self-host#backup) |
+| Change a setting | [Configuration](/docs/configuration) |
+
+## Change your answers
+
+Run `npx khizana setup` again. Your saved answers are filled in, and pressing Enter keeps a saved secret. Your
+data and keys stay as they are.
+
+If port 3960 is taken, choose another one:
+
+```bash
+npx khizana setup --port 3970
+```
+
+## Without a terminal
+
+In a script, add `--yes` and give the answers as options and the secrets as variables:
+
+```bash
+KHIZANA_SMTP_PASSWORD=... npx khizana setup --yes \
+  --owner-email you@example.com \
+  --url https://home.example.com \
+  --set EMAIL_PROVIDER=smtp \
+  --set SMTP_HOST=smtp.example.com \
+  --set SMTP_USER=you \
+  --set EMAIL_FROM_ADDRESS=home@example.com
+```
+
+Credentials are tried here too, and a refused one stops the setup. `--skip-checks` leaves that out.
+`npx khizana --help` lists every option.
+
+## Build it from source
+
+```bash
+git clone https://github.com/anbturki/khizana && cd khizana
+npx khizana setup --build .
+```
+
+The build takes about two minutes on a computer with 8 cores, and works with 4 GB of memory for Docker. An installation made this way is upgraded with `npx khizana upgrade --build .`
+

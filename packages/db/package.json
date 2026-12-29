@@ -1,0 +1,34 @@
+{
+  "name": "@khizana/db",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./host": "./src/host/index.ts",
+    "./schemas": "./src/schemas/index.ts"
+  },
+  "scripts": {
+    "db:check": "bun --env-file=../../.env run drizzle-kit check",
+    "db:generate": "bun --env-file=../../.env run drizzle-kit generate",
+    "db:migrate": "bun --env-file=../../.env src/scripts/migrate.ts",
+    "db:studio": "bun --env-file=../../.env run drizzle-kit studio",
+    "test": "bun --env-file=../../.env test",
+    "test:app-role": "bun --env-file=../../.env test ./src/app-role.test.ts",
+    "typecheck": "tsc --noEmit",
+    "db:orphans:delete": "bun --env-file=../../.env run src/scripts/delete-workspace-orphans.ts"
+  },
+  "dependencies": {
+    "@anbase/audit": "^0.5.1",
+    "@anbase/db": "^0.9.3",
+    "@anbase/errors": "^0.3.5",
+    "@anbase/logger": "^0.7.0",
+    "@khizana/shared": "workspace:*",
+    "drizzle-orm": "^0.45.3",
+    "postgres": "^3.4.9"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.11"
+  },
+  "license": "Apache-2.0"
+}

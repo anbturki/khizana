@@ -1,0 +1,54 @@
+---
+title: Client call practice
+description: Practise the English of client calls with short replies, typed from memory.
+---
+
+This app is for people who hold client calls in English and want better answers ready. You practise short
+replies to things clients say.
+
+<ScreenPicture file="practice" alt="The practice screen with ten replies for today." />
+
+## How a reply is built
+
+A reply is made of one to four moves, such as **Acknowledge**, **Ask an open question** or **Propose
+action**. The playbook in the app explains each move, with an example and the published source it comes
+from.
+
+There are 12 starter calls with 69 replies. You can load them, change them, or write your own.
+
+## The daily session
+
+Each day you get up to ten replies: the ones that are due, the ones you find hard, and a few new ones. You
+go through them twice.
+
+1. The reply is shown, and you type it as you read it.
+2. The reply is hidden, and you type it from memory.
+
+Your score is how many words match the suggested reply. It decides when the reply comes back: soon after a
+weak answer, later after a strong one.
+
+## The path
+
+The path takes you through one call at a time: its phrases, single moves, whole replies, then the whole
+call. The last step is a checkpoint from memory. An average of 80% passes it and opens the next call.
+
+## Structure check
+
+You can ask a model whether your reply has the right moves in the right order. This needs an Anthropic API
+key in the settings and the app's permission for it. It is advice only and never changes your score.
+
+## What your agent can do
+
+| To | It calls |
+| --- | --- |
+| See today's session | `callpractice_get_today` |
+| See your streak and what is due | `callpractice_get_progress` |
+| Add a call or a reply | `callpractice_create_call`, `callpractice_save_reply` |
+| Look up a move | `callpractice_get_move` |
+
+For example, you can ask your agent to turn the notes from a real call into new replies to practise.
+
+## Reminder
+
+The app offers one reminder, **Daily practice**, at 09:00 in your time zone. It clears once the day's
+session is done.

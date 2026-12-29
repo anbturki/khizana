@@ -1,0 +1,56 @@
+import type { HostPermission } from "@khizana/shared/host";
+import {
+  AlarmClock,
+  Bell,
+  CalendarClock,
+  Database,
+  FilePlus,
+  Files,
+  Folders,
+  Inbox,
+  Link,
+  type LucideIcon,
+  Network,
+  Radio,
+  Repeat,
+  Search,
+  Send,
+  Sparkles,
+} from "lucide-react";
+
+// next-intl reads a dot in a key as nesting, so permission ids map to flat keys.
+export const PERMISSION_KEYS = {
+  "search.write": "searchWrite",
+  "references.read": "referencesRead",
+  "references.write": "referencesWrite",
+  "files.read": "filesRead",
+  "files.write": "filesWrite",
+  "notify.send": "notifySend",
+  "scheduler.write": "schedulerWrite",
+  "events.publish": "eventsPublish",
+  "reminders.write": "remindersWrite",
+  "review.write": "reviewWrite",
+  "ai.judge": "aiJudge",
+  "records.write": "recordsWrite",
+  "spaces.write": "spacesWrite",
+  "email.receive": "emailReceive",
+  "email.send": "emailSend",
+} as const satisfies Record<HostPermission, string>;
+
+export const PERMISSION_ICONS = {
+  "search.write": Search,
+  "references.read": Network,
+  "references.write": Link,
+  "files.read": Files,
+  "files.write": FilePlus,
+  "notify.send": Bell,
+  "scheduler.write": CalendarClock,
+  "events.publish": Radio,
+  "reminders.write": AlarmClock,
+  "review.write": Repeat,
+  "ai.judge": Sparkles,
+  "records.write": Database,
+  "spaces.write": Folders,
+  "email.receive": Inbox,
+  "email.send": Send,
+} as const satisfies Record<HostPermission, LucideIcon>;

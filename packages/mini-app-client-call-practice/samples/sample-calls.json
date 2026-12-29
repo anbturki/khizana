@@ -1,0 +1,143 @@
+{
+  "items": [
+    {
+      "id": "kickoff-call",
+      "title": "Project kickoff",
+      "clientName": "Sam",
+      "clientRole": "CTO",
+      "topic": "Cloud migration kickoff",
+      "glossary": [],
+      "replies": [
+        {
+          "id": "start-date",
+          "clientMessage": "When can your team start?",
+          "segments": [
+            {
+              "move": "confirm",
+              "text": "We can start on Monday."
+            },
+            {
+              "move": "next-step",
+              "text": "I will send the plan today."
+            }
+          ],
+          "keyPhrases": []
+        },
+        {
+          "id": "scope",
+          "clientMessage": "What exactly is in scope?",
+          "segments": [
+            {
+              "move": "clarify",
+              "text": "Let me make sure I understand the scope."
+            },
+            {
+              "move": "answer",
+              "text": "It covers the API and the database, not the mobile apps."
+            }
+          ],
+          "keyPhrases": []
+        },
+        {
+          "id": "risk",
+          "clientMessage": "Do you see any risks?",
+          "segments": [
+            {
+              "move": "answer",
+              "text": "The main risk is the data migration window."
+            },
+            {
+              "move": "mitigate",
+              "text": "We will rehearse it twice before the cutover."
+            }
+          ],
+          "keyPhrases": []
+        }
+      ]
+    },
+    {
+      "id": "status-update",
+      "title": "Weekly status update",
+      "clientName": "Maya",
+      "clientRole": "Product manager",
+      "topic": "Delivery status",
+      "glossary": [],
+      "replies": [
+        {
+          "id": "progress",
+          "clientMessage": "How is the project going?",
+          "segments": [
+            {
+              "move": "answer",
+              "text": "We are on track for the March release."
+            },
+            {
+              "move": "detail",
+              "text": "Authentication and billing are finished."
+            }
+          ],
+          "keyPhrases": []
+        },
+        {
+          "id": "delay",
+          "clientMessage": "Why is the report late?",
+          "segments": [
+            {
+              "move": "apologise",
+              "text": "Sorry for the delay."
+            },
+            {
+              "move": "explain",
+              "text": "A dependency changed at the last minute."
+            },
+            {
+              "move": "next-step",
+              "text": "You will have it by tomorrow noon."
+            }
+          ],
+          "keyPhrases": []
+        }
+      ]
+    },
+    {
+      "id": "pricing-call",
+      "title": "Pricing discussion",
+      "clientName": "Omar",
+      "clientRole": "Head of finance",
+      "topic": "Budget and pricing",
+      "glossary": [],
+      "replies": [
+        {
+          "id": "budget",
+          "clientMessage": "This is above our budget.",
+          "segments": [
+            {
+              "move": "empathise",
+              "text": "I understand the concern."
+            },
+            {
+              "move": "offer",
+              "text": "We can split the work into two phases to spread the cost."
+            }
+          ],
+          "keyPhrases": []
+        },
+        {
+          "id": "discount",
+          "clientMessage": "Can you give us a discount?",
+          "segments": [
+            {
+              "move": "hedge",
+              "text": "I would need to check with my team first."
+            },
+            {
+              "move": "next-step",
+              "text": "I will come back to you by Friday."
+            }
+          ],
+          "keyPhrases": []
+        }
+      ]
+    }
+  ]
+}

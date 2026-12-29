@@ -1,0 +1,148 @@
+import type { Source } from "./types";
+
+export const SOURCES: Source[] = [
+  {
+    key: "laer",
+    name: "LAER model",
+    publisher: "Apizee",
+    url: "https://www.apizee.com/laer-model.php",
+  },
+  {
+    key: "spin",
+    name: "SPIN selling",
+    publisher: "Zendesk",
+    url: "https://www.zendesk.com/in/blog/spin-selling/",
+  },
+  {
+    key: "minto",
+    name: "Minto Pyramid Principle",
+    publisher: "BetterUp",
+    url: "https://www.betterup.com/blog/minto-pyramid",
+  },
+  {
+    key: "active",
+    name: "Active listening techniques",
+    publisher: "MIT",
+    url: "https://web.mit.edu/course/other/collaboration/mainsite/modules/module1/1.10.6.html",
+  },
+  {
+    key: "empathy",
+    name: "Empathy statements",
+    publisher: "SupportBee",
+    url: "https://supportbee.com/blog/empathy-statements-for-customer-service",
+  },
+  {
+    key: "discovery",
+    name: "Solutions architect discovery calls",
+    publisher: "Aced, formerly Exponent",
+    url: "https://www.aced.io/blog/solutions-architect-discovery-process",
+  },
+  {
+    key: "consult",
+    name: "Questions to discover information",
+    publisher: "Think Insights",
+    url: "https://thinkinsights.net/consulting/questions-discover-information",
+  },
+  {
+    key: "wrap",
+    name: "Running client meetings",
+    publisher: "Fellow",
+    url: "https://fellow.ai/blog/plan-and-run-effective-client-meetings-cant-miss-steps-to-follow/",
+  },
+  {
+    key: "chunks",
+    name: "Formulaic sequences for improving oral fluency",
+    publisher: "K. Oberg, MA paper 2013, abstract only",
+    url: "https://minds.wisc.edu/items/68df8400-5cad-494c-b0a6-b714cb20313b/full",
+  },
+  {
+    key: "jump",
+    name: "Planning a discovery meeting agenda",
+    publisher: "Jump",
+    url: "https://jump.ai/advisor-trends/client-engagement/discovery-meeting-agenda",
+  },
+  {
+    key: "adr",
+    name: "Decision record template by Michael Nygard",
+    publisher: "clan.lol docs",
+    url: "https://clan.lol/docs/26.05/decisions/template",
+  },
+  {
+    key: "options",
+    name: "Options appraisal: a pragmatic guide",
+    publisher: "Scott Logic, Jan 2026",
+    url: "https://blog.scottlogic.com/2026/01/06/options-appraisal-pragmatic-guide.html",
+  },
+  {
+    key: "waf",
+    name: "Pillars of the Well-Architected Framework",
+    publisher: "AWS documentation",
+    url: "https://docs.aws.amazon.com/it_it/wellarchitected/latest/migration-lens/well-architected-framework-pillars.html",
+  },
+  {
+    key: "teachback",
+    name: "Teach-back",
+    publisher: "AHRQ",
+    url: "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
+  },
+  {
+    key: "prep",
+    name: "How to stop rambling (PREP)",
+    publisher: "Talaera",
+    url: "https://www.talaera.com/speaking/how-to-stop-rambling",
+  },
+  {
+    key: "sbar",
+    name: "SBAR",
+    publisher: "Metro North Health, Queensland",
+    url: "https://metronorth.health.qld.gov.au/extranet/micro-skills/situation-background-assessment-and-recommendation",
+  },
+  {
+    key: "incident",
+    name: "Incident communication best practices",
+    publisher: "incident.io",
+    url: "https://incident.io/blog/incident-communication-best-practices",
+  },
+  {
+    key: "statuspal",
+    name: "Incident communication handbook",
+    publisher: "Statuspal",
+    url: "https://docs.statuspal.io/incident-communication-handbook/during-incident",
+  },
+  {
+    key: "hyperbound",
+    name: "Sales objection handling techniques",
+    publisher: "Hyperbound",
+    url: "https://www.hyperbound.ai/blog/sales-objection-handling-techniques",
+  },
+  {
+    key: "dontknow",
+    name: "It's OK to not have all the answers",
+    publisher: "Cisco Blogs, 2019",
+    url: "https://blogs.cisco.com/partner/i-dont-know-its-ok-to-not-have-all-the-answers",
+  },
+  {
+    key: "uncertainty",
+    name: "Communicating uncertainty and risk",
+    publisher: "CodeSignal",
+    url: "https://codesignal.com/learn/courses/communicate-insights-and-drive-action/lessons/communicating-uncertainty-and-risk",
+  },
+  {
+    key: "signpost",
+    name: "Signposting in English",
+    publisher: "Leonardo English",
+    url: "https://www.leonardoenglish.com/blog/signposting",
+  },
+  {
+    key: "analogy",
+    name: "Explain using analogies",
+    publisher: "Zak Knill",
+    url: "https://zknill.io/posts/explain-using-analogies/",
+  },
+  {
+    key: "map",
+    name: "Mutual action plans",
+    publisher: "Highspot",
+    url: "https://www.highspot.com/en-gb/blog/mutual-action-plan/",
+  },
+];

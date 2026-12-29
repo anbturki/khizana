@@ -1,0 +1,39 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "workflows": [
+    {
+      "binding": "HOST_JOBS",
+      "name": "khizana-host-jobs",
+      "class_name": "HostJobs",
+      "schedules": ["* * * * *"],
+      "default_retention": {
+        "success_retention": "1 day",
+        "error_retention": "7 days"
+      }
+    }
+  ],
+  "name": "khizana-api",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-09-21",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true
+  },
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "00000000000000000000000000000000"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "khizana-files"
+    },
+    {
+      "binding": "BACKUPS",
+      "bucket_name": "khizana-backups"
+    }
+  ]
+}

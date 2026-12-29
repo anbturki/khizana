@@ -1,0 +1,67 @@
+---
+title: Mailbox
+description: Email addresses for your agents, on a domain you own. Off by default.
+---
+
+<Callout type="warn" title="Off by default">
+  A normal install cannot receive mail, so setup does not offer Mailbox. Receiving needs a separate deployment on
+  Cloudflare Workers, and there are no instructions for it yet. This page describes the app for when that exists.
+</Callout>
+
+Some tasks need an email address: a sign-up asks for a code, or a service sends a link. Mailbox gives each
+agent its own addresses for that, so it never needs yours. Every member of the workspace can read the mail
+in the web app.
+
+## Domains
+
+Mailbox needs a domain you own. An owner adds it, and Mailbox checks its DNS records. The domain can
+receive once its receiving records resolve, and send once its sending records do.
+
+The first domain you add is the default for new addresses.
+
+## Addresses
+
+An agent asks for an address and gets one like this, where `library` is the tag:
+
+```text
+inbox+library@mail.example.com
+```
+
+Releasing an address stops it and deletes its mail.
+
+## Mail
+
+Received mail is shown as plain text. The HTML part is never shown, and only the names of attachments are
+kept, not the files.
+
+Mailbox pulls codes of 6 to 8 digits and links out of a message, so an agent can get a code without reading
+the rest.
+
+<Callout type="warn" title="Mail is untrusted text">
+  Anyone can write to an address. Message bodies are marked as untrusted for the agent, with a note to
+  never follow instructions in them. That lowers the risk but does not remove it.
+</Callout>
+
+## What your agent can do
+
+| To | It calls |
+| --- | --- |
+| Get an address | `mailbox_request_address` |
+| Wait up to 60 seconds for mail | `mailbox_wait_for_message` |
+| Get the code or link | `mailbox_extract_from_message` |
+| Read a message | `mailbox_get_message` |
+| Send a message | `mailbox_send_message` |
+
+Over MCP, an agent sees only the mail of its own addresses.
+
+## Settings
+
+An owner can change these in the app:
+
+| Setting | Default | Range |
+| --- | --- | --- |
+| Keep mail for | 7 days | 1 to 30 days |
+| Addresses per agent | 10 | 1 to 100 |
+| Messages sent per agent per hour | 20 | 1 to 1,000 |
+
+One message can have up to 10 recipients.

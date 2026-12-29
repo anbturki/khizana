@@ -1,0 +1,19 @@
+.picture {
+  display: block;
+
+  & img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border-radius: 6px;
+  }
+
+  &[data-theme="light"] {
+    display: var(--light-picture);
+  }
+
+  &[data-theme="dark"] {
+    display: var(--dark-picture);
+  }
+}

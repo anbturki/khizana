@@ -1,0 +1,22 @@
+{
+  "name": "@khizana/mini-app-fixture",
+  "version": "0.0.0",
+  "dependencies": {
+    "@khizana/host-sdk": "workspace:*",
+    "zod": "^4.6.5"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./spec": "./src/spec.ts"
+  },
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@anbase/logger": "^0.7.0"
+  },
+  "license": "Apache-2.0"
+}

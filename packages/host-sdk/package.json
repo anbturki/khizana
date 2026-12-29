@@ -1,0 +1,21 @@
+{
+  "name": "@khizana/host-sdk",
+  "type": "module",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@anbase/errors": "^0.3.5",
+    "@anbase/logger": "^0.7.0",
+    "@anbase/version-gate": "^0.1.4",
+    "@khizana/shared": "workspace:*",
+    "zod": "^4.6.5"
+  },
+  "license": "Apache-2.0"
+}

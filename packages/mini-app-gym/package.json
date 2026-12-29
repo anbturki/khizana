@@ -1,0 +1,22 @@
+{
+  "name": "@khizana/mini-app-gym",
+  "version": "0.0.0",
+  "dependencies": {
+    "@anbase/errors": "^0.3.5",
+    "@khizana/host-sdk": "workspace:*",
+    "zod": "^4.6.5"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@anbase/logger": "^0.7.0"
+  },
+  "license": "Apache-2.0"
+}

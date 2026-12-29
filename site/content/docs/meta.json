@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "index",
+    "get-started",
+    "configuration",
+    "---Use it---",
+    "...apps",
+    "connect-an-agent",
+    "---Extend it---",
+    "write-a-mini-app",
+    "architecture",
+    "development",
+    "---Run it---",
+    "self-host",
+    "security"
+  ]
+}

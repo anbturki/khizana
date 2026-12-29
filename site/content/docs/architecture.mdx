@@ -1,0 +1,63 @@
+---
+title: Architecture
+description: The parts of Khizana and how a request passes through them.
+---
+
+Khizana has three running parts: a web app, an API and a Postgres database. Uploaded files are kept in
+separate file storage.
+
+```text
+ you, in a browser        your agent
+        |                     |
+        v                     |
+    web app                   |  /mcp
+    (Next.js)                 |
+        |                     |
+        v                     v
+  +-----------------------------------+
+  | API (Elysia on Bun)               |
+  |                                   |
+  |  host: sign-in, workspaces,       |
+  |        permissions, activity log  |
+  |                                   |
+  |  mini-apps: work, gym, mailbox,   |
+  |             client call practice  |
+  +-----------------------------------+
+        |                     |
+        v                     v
+    Postgres             file storage
+```
+
+## Host and mini-apps
+
+The API is a host for mini-apps. The host owns what every app needs: sign-in, workspaces and roles, search,
+links between items, files, notifications, reminders, scheduled work, pages and the activity log.
+
+A mini-app is a TypeScript package. It gets those things from the host through ports, one for each
+permission. It does not open the database, and it does not import the host's code.
+
+## One action, several ways in
+
+Every action of an app is an operation. The host reads its description and offers it as:
+
+- a request for the web app
+- a tool for agents, named with the app's prefix
+- a Telegram command, if the operation has one
+
+Each way in makes the same checks: is the caller a member, is the app installed and visible to them, does
+their role allow it, and is the input valid. Then the same function runs.
+
+## Where things are
+
+| Folder | Holds |
+| --- | --- |
+| `apps/backend` | The API and the host |
+| `apps/client` | The web app |
+| `packages/host-sdk` | The contract for mini-apps |
+| `packages/mini-app-*` | One package for each mini-app |
+| `packages/shared` | Values that the API and the web app both use |
+| `packages/db` | The database schema and its migrations |
+
+Inside the API, each part of the host has its rules in one folder and its adapters in another. An adapter is
+code for one outside thing, such as Postgres or an email service. `apps/backend/src/host/create-host.ts` is
+where adapters are chosen.

@@ -1,0 +1,47 @@
+---
+title: Introduction
+description: What Khizana is, what it holds, and who can open what.
+---
+
+Khizana is a home for small apps that you run on your own machine. The apps share one sign-in, one
+search, one set of notifications and one activity log. Your AI agent uses the same apps over MCP, the
+protocol that Claude, ChatGPT and other assistants use to call tools.
+
+Khizana is the Arabic word for a cabinet.
+
+## What is in it
+
+| App | What you do there |
+| --- | --- |
+| [Pages](/docs/apps/pages) | Write documents and draw canvases, kept in spaces |
+| [Work](/docs/apps/work) | Track tasks across projects |
+| [Gym](/docs/apps/gym) | Plan a training week and log your sets |
+| [Mailbox](/docs/apps/mailbox) | Give agents email addresses. Off by default: a normal install cannot receive mail |
+| [Client call practice](/docs/apps/client-call-practice) | Practise short replies for client calls |
+
+Pages are part of the home itself. The other four are mini-apps: an owner installs them, chooses what
+each may do, and can turn them off or remove them.
+
+## Words used in these docs
+
+| Word | Meaning |
+| --- | --- |
+| Workspace | Where data lives. Everyone gets a personal one, and you can create shared ones |
+| Member | A person in a workspace, with the role owner, editor or viewer |
+| Mini-app | A small app that runs inside Khizana, such as Gym |
+| Permission | Something a mini-app may do, such as send notifications |
+| Agent | An AI assistant that reaches a workspace over MCP |
+| Key | What an agent signs in with. It has its own access and its own list of apps |
+
+## You and your agent
+
+Each action in a mini-app is written once. The button you press and the tool your agent calls run the
+same code, with the same checks. An agent never has more access than the member who connected it, and
+each of its calls is written to the activity log.
+
+[Connect an agent](/docs/connect-an-agent) explains how to limit a key.
+
+## State of the project
+
+Khizana is alpha. Settings, data and the mini-app contract can change between versions, so keep
+backups. It is open source code under the Apache-2.0 licence. There is no hosted version.

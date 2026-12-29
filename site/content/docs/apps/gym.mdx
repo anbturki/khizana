@@ -1,0 +1,55 @@
+---
+title: Gym
+description: Plan a repeating training week, follow today's workout and log your sets.
+---
+
+Gym starts empty. You make a plan, fill it with your own exercises, and log what you did.
+
+<ScreenPicture file="gym" alt="Today's workout, with one of four exercises done." />
+
+## Plan
+
+A plan is one week that repeats. Each day has a name, such as Push, or is a rest day. A training day has
+three sections: warmup, main and cooldown. You can keep several plans, and one of them is active.
+
+## Today
+
+Today shows the workout for the current weekday from the active plan, with your progress. Log a set with
+reps and a weight in kilograms, or with seconds for timed exercises. You can log more sets than planned.
+
+When you log the first set, Gym copies the day's exercises into the session. Changing the plan later does
+not rewrite past workouts.
+
+## Library
+
+The library holds exercises, machines and muscle groups. An exercise can have notes on how to do it and
+links to videos or articles. One with logged sets cannot be deleted, only archived, so its history stays.
+
+The library and the plans are shared by the workspace. Your sessions and sets are yours alone.
+
+## What your agent can do
+
+| To | It calls |
+| --- | --- |
+| See today's workout | `gym_get_today` |
+| Log one or more sets | `gym_log_set` |
+| Look at past sessions | `gym_get_history` |
+| Build a plan | `gym_save_plan`, `gym_save_day`, `gym_save_item` |
+| Add an exercise | `gym_save_exercise` |
+
+## Telegram
+
+The Telegram bot was not tested with a real chat yet. If it is set up and you have linked your chat, these commands work there:
+
+| Command | What it does |
+| --- | --- |
+| `/gym_today` | Shows today's workout |
+| `/gym_log <exercise> <weight> <reps> [sets]` | Logs sets |
+| `/gym_log <exercise> <seconds>s [sets]` | Logs a timed exercise |
+| `/gym_undo [exercise]` | Removes the last logged set |
+| `/gym_done` | Finishes the workout |
+
+## Reminder
+
+Gym offers one reminder, **Workout**, at 18:00 in your time zone. You can switch it on and change the time
+in settings. Finishing the workout clears it for the day.

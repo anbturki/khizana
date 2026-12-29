@@ -1,0 +1,244 @@
+@import "tailwindcss";
+@import "@anbase/ui/tokens.css";
+@source "../../node_modules/@anbase/components/dist";
+@source "../../../../node_modules/@anbase/components/dist";
+@source "../../node_modules/@anbase/forms/dist";
+@source "../../../../node_modules/@anbase/forms/dist";
+
+/* tokens.css switches on a .dark class; Tailwind's own dark: variant follows
+   prefers-color-scheme until told otherwise. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* App accents: each --ink-* clears 4.5:1 on its --tint-*, on --card and on --background.
+   Every text pair below clears WCAG 2.2 SC 1.4.3 (4.5:1); the design's grey
+   label (#6b6860) was darkened because it measured 4.50:1 on --muted. */
+:root {
+  --background: #f4f3ee;
+  --foreground: #1d1c1a;
+  --card: #ffffff;
+  --card-foreground: #1d1c1a;
+  --popover: #ffffff;
+  --popover-foreground: #1d1c1a;
+
+  --primary: #1f5e5b;
+  --primary-foreground: #ffffff;
+  --primary-text: #1f5e5b;
+  --secondary: #e9e7e0;
+  --secondary-foreground: #1d1c1a;
+  --muted: #e9e7e0;
+  --muted-foreground: #625f58;
+  --accent: #e6efee;
+  --accent-foreground: #1f5e5b;
+
+  --success: #2e7d32;
+  --warning: #8a5a00;
+  --warning-foreground: #ffffff;
+  --destructive: #a12a2a;
+  --caution: #f7ecd2;
+  --caution-foreground: #6b4400;
+
+  --border: #d5d2c8;
+  --border-width: 1px;
+  --divider: #eceae3;
+  --well: #f7f6f2;
+  /* Vendored overlays paint bg-overlay/80, so this alpha lands at 0.34. */
+  --overlay: rgb(29 28 26 / 0.425);
+  --overlay-blur: 16px;
+  --shadow-float: 0 24px 64px rgb(29 28 26 / 0.28);
+  --shadow-menu: 0 12px 32px rgb(29 28 26 / 0.16);
+  --cover-glow: rgb(255 255 255 / 0.38);
+  --cover-glow-soft: rgb(255 255 255 / 0.28);
+  --input: #d9d6cc;
+  --ring: #1f5e5b;
+
+  --sidebar: #ebe9e2;
+  --sidebar-foreground: var(--foreground);
+  --sidebar-accent: var(--muted);
+  --section-tabs-line-bg: var(--background);
+  --section-tabs-indicator-color: var(--primary);
+  --tabs-active-bg: var(--card);
+  --tabs-list-height: 1.75rem;
+  --tabs-list-padding: 0.125rem;
+  --tabs-trigger-padding-x: 0.5rem;
+  --tabs-trigger-padding-y: 0.125rem;
+  --section-tabs-line-height: 2rem;
+  --section-tabs-item-padding-x: 0.5rem;
+  --input-bg: var(--card);
+  --button-outline-bg: var(--card);
+
+  --avatar: #e3e1da;
+  --avatar-foreground: #4a4842;
+  --app-tint: #dcebe8;
+  --app-ink: #1f5e5b;
+  --tint-teal: #dcebe8;
+  --ink-teal: #1f5e5b;
+  --tint-indigo: #e3e3f2;
+  --ink-indigo: #3e3f8f;
+  --tint-amber: #f0e4d2;
+  --ink-amber: #7a4e12;
+  --tint-olive: #e1ebd6;
+  --ink-olive: #476b1f;
+  --tint-rose: #f2dfe3;
+  --ink-rose: #8a2f45;
+  --tint-slate: #e8e6e0;
+  --ink-slate: #4a4842;
+  --cover-from-teal: #bfdcd7;
+  --cover-to-teal: #e8f2f0;
+  --cover-from-indigo: #cbcdee;
+  --cover-to-indigo: #ebebf7;
+  --cover-from-amber: #ebd3ae;
+  --cover-to-amber: #f7ebd6;
+  --cover-from-olive: #cbe0b0;
+  --cover-to-olive: #eaf2dd;
+  --cover-from-rose: #ebc4cd;
+  --cover-to-rose: #f7e5e9;
+  --cover-from-slate: #d5d3cb;
+  --cover-to-slate: #efeeea;
+
+  --radius: 0.625rem;
+}
+
+.dark {
+  --background: #1a1917;
+  --foreground: #f1efe9;
+  --card: #24231f;
+  --card-foreground: #f1efe9;
+  --popover: #24231f;
+  --popover-foreground: #f1efe9;
+
+  --primary: #7cc4bd;
+  --primary-foreground: #10201f;
+  --primary-text: #8fd0c9;
+  --secondary: #2e2c28;
+  --secondary-foreground: #f1efe9;
+  --muted: #2e2c28;
+  --muted-foreground: #b5b1a8;
+  --accent: #1f3634;
+  --accent-foreground: #9fd8d1;
+
+  --warning: #e0b25c;
+  --warning-foreground: #1a1917;
+  --destructive: #f28b82;
+  --caution: #3a2e14;
+  --caution-foreground: #e9c27a;
+
+  --border: #3d3b35;
+  --divider: #302e2a;
+  --well: #2a2925;
+  --overlay: rgb(0 0 0 / 0.6);
+  --shadow-float: 0 24px 64px rgb(0 0 0 / 0.55);
+  --shadow-menu: 0 12px 32px rgb(0 0 0 / 0.45);
+  --cover-glow: rgb(255 255 255 / 0.08);
+  --cover-glow-soft: rgb(255 255 255 / 0.05);
+  --input: #45423b;
+  --ring: #7cc4bd;
+
+  --sidebar: #201f1c;
+  --sidebar-foreground: var(--foreground);
+  --sidebar-accent: var(--muted);
+  --section-tabs-line-bg: var(--background);
+  --section-tabs-indicator-color: var(--primary);
+  --tabs-active-bg: var(--card);
+  --tabs-list-height: 1.75rem;
+  --tabs-list-padding: 0.125rem;
+  --tabs-trigger-padding-x: 0.5rem;
+  --tabs-trigger-padding-y: 0.125rem;
+  --section-tabs-line-height: 2rem;
+  --section-tabs-item-padding-x: 0.5rem;
+  --input-bg: var(--card);
+  --button-outline-bg: var(--card);
+
+  --avatar: #34322d;
+  --avatar-foreground: #e3e1da;
+  --app-tint: #1f3634;
+  --app-ink: #9fd8d1;
+  --tint-teal: #1f3634;
+  --ink-teal: #9fd8d1;
+  --tint-indigo: #2a2b4a;
+  --ink-indigo: #b9baf0;
+  --tint-amber: #3a2e1a;
+  --ink-amber: #e8c38e;
+  --tint-olive: #2a3520;
+  --ink-olive: #bfd9a0;
+  --tint-rose: #3d2229;
+  --ink-rose: #f0b3c1;
+  --tint-slate: #2e2c28;
+  --ink-slate: #d9d6cc;
+  --cover-from-teal: #2a4a46;
+  --cover-to-teal: #1e302e;
+  --cover-from-indigo: #34365e;
+  --cover-to-indigo: #24253d;
+  --cover-from-amber: #4a3a20;
+  --cover-to-amber: #30261a;
+  --cover-from-olive: #34442a;
+  --cover-to-olive: #242e1d;
+  --cover-from-rose: #4d2a33;
+  --cover-to-rose: #331d23;
+  --cover-from-slate: #3a3833;
+  --cover-to-slate: #2a2925;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), var(--font-arabic), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono);
+  --color-avatar: var(--avatar);
+  --color-avatar-foreground: var(--avatar-foreground);
+  --color-app-tint: var(--app-tint);
+  --color-app-ink: var(--app-ink);
+  --color-tint-teal: var(--tint-teal);
+  --color-ink-teal: var(--ink-teal);
+  --color-tint-indigo: var(--tint-indigo);
+  --color-ink-indigo: var(--ink-indigo);
+  --color-tint-amber: var(--tint-amber);
+  --color-ink-amber: var(--ink-amber);
+  --color-tint-olive: var(--tint-olive);
+  --color-ink-olive: var(--ink-olive);
+  --color-tint-rose: var(--tint-rose);
+  --color-ink-rose: var(--ink-rose);
+  --color-tint-slate: var(--tint-slate);
+  --color-ink-slate: var(--ink-slate);
+  --color-cover-from-teal: var(--cover-from-teal);
+  --color-cover-to-teal: var(--cover-to-teal);
+  --color-cover-from-indigo: var(--cover-from-indigo);
+  --color-cover-to-indigo: var(--cover-to-indigo);
+  --color-cover-from-amber: var(--cover-from-amber);
+  --color-cover-to-amber: var(--cover-to-amber);
+  --color-cover-from-olive: var(--cover-from-olive);
+  --color-cover-to-olive: var(--cover-to-olive);
+  --color-cover-from-rose: var(--cover-from-rose);
+  --color-cover-to-rose: var(--cover-to-rose);
+  --color-cover-from-slate: var(--cover-from-slate);
+  --color-cover-to-slate: var(--cover-to-slate);
+  --color-divider: var(--divider);
+  --color-well: var(--well);
+  --color-caution: var(--caution);
+  --color-caution-foreground: var(--caution-foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+/* React Flow paints its attribution on a white chip in both themes; let the stage tone show. */
+.react-flow {
+  --xy-attribution-background-color: transparent;
+}
+
+/* An app that paints its own page tone lends it to the sheet around it, so the header matches.
+   These are Client Call Practice's own --ccp-panel, --ccp-text, --ccp-soft and --ccp-chip values. */
+[data-sheet-app="client-call-practice"] {
+  --background: #151a1e;
+  --foreground: #e8edf0;
+  --popover: #151a1e;
+  --popover-foreground: #e8edf0;
+  --muted: #2a3238;
+  --muted-foreground: #a9b6bf;
+  --border: #2f3a41;
+}
