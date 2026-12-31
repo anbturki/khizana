@@ -36,5 +36,8 @@
     "turbo": "^2.11.3",
     "typescript": "^7.0.2"
   },
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "overrides": {
+    "ws": "^8.23.4"
+  }
 }

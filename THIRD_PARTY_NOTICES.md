@@ -716,7 +716,7 @@ The fonts are downloaded when the web app is built, and served by it. The contai
 | wrap-ansi@9.0.2 | MIT |
 | wrappy@1.0.2 | ISC |
 | write-file-atomic@5.0.1 | ISC |
-| ws@8.23.1 | MIT |
+| ws@8.23.4 | MIT |
 | y-protocols@1.0.7 | MIT |
 | y18n@5.0.8 | ISC |
 | yaml@2.9.1 | ISC |
@@ -12003,7 +12003,7 @@ Permission to use, copy, modify, and/or distribute this software for any purpose
 THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ~~~~
 
-### ws@8.23.1
+### ws@8.23.4
 
 ~~~~
 Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com>
